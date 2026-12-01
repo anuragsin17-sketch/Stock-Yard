@@ -1255,7 +1255,7 @@
       "ltp": 40.0,
       "dist_pct": -6.02,
       "in_entry_zone": true,
-      "ltp_updated_at": "2026-12-01T22:07:14.552451",
+      "ltp_updated_at": "2026-12-01T23:16:28.097744",
       "in_place_order_zone": false,
       "place_order_entry_at": "2026-11-06T10:46:35.968225",
       "place_order_entry_ltp": 42.72,
@@ -1901,7 +1901,7 @@
       "ltp": 87.2,
       "dist_pct": 18.3,
       "in_entry_zone": false,
-      "ltp_updated_at": "2026-12-01T22:07:14.552490",
+      "ltp_updated_at": "2026-12-01T23:16:28.097786",
       "in_place_order_zone": false
     },
     {
@@ -3231,7 +3231,7 @@
       "ltp": 196.4,
       "dist_pct": 2.77,
       "in_entry_zone": false,
-      "ltp_updated_at": "2026-12-01T22:07:14.552586",
+      "ltp_updated_at": "2026-12-01T23:16:28.097859",
       "in_place_order_zone": false,
       "place_order_entry_at": "2026-11-26T12:20:01.337973",
       "place_order_entry_ltp": 194.86,
