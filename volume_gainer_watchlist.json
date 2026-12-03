@@ -1,9 +1,9 @@
 {
   "last_scan_run": {
-    "timestamp": "2026-12-02 08:09 IST",
-    "date": "2026-12-01",
-    "new_stocks": 9,
-    "total": 272
+    "timestamp": "2026-12-03 12:46 IST",
+    "date": "2026-12-03",
+    "new_stocks": 4,
+    "total": 276
   },
   "stocks": [
     {
@@ -6567,6 +6567,74 @@
       "in_entry_zone": false,
       "ltp_updated_at": "2026-12-03T12:37:41.215888",
       "in_place_order_zone": false
+    },
+    {
+      "ticker": "NDLVENTURE",
+      "company": "NDLVENTURE",
+      "added_date": "2026-12-03",
+      "gain_pct": 20.0,
+      "close_price": 130.57,
+      "prev_close": 108.81,
+      "prev_day_low": 109.57,
+      "alert_threshold": 115.05,
+      "sl_price": 105.19,
+      "target_price": 126.01,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 140.0,
+      "week_52_low": 84.2
+    },
+    {
+      "ticker": "SOLEX",
+      "company": "SOLEX",
+      "added_date": "2026-12-03",
+      "gain_pct": 20.0,
+      "close_price": 715.6,
+      "prev_close": 596.35,
+      "prev_day_low": 590.3,
+      "alert_threshold": 619.81,
+      "sl_price": 566.69,
+      "target_price": 678.84,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 1681.3,
+      "week_52_low": 522.0
+    },
+    {
+      "ticker": "EXICOM",
+      "company": "EXICOM",
+      "added_date": "2026-12-03",
+      "gain_pct": 13.54,
+      "close_price": 140.76,
+      "prev_close": 123.97,
+      "prev_day_low": 122.02,
+      "alert_threshold": 128.12,
+      "sl_price": 117.14,
+      "target_price": 140.32,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 189.17,
+      "week_52_low": 75.6
+    },
+    {
+      "ticker": "KECL",
+      "company": "KECL",
+      "added_date": "2026-12-03",
+      "gain_pct": 13.16,
+      "close_price": 125.48,
+      "prev_close": 110.89,
+      "prev_day_low": 107.55,
+      "alert_threshold": 112.93,
+      "sl_price": 103.25,
+      "target_price": 123.68,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 155.0,
+      "week_52_low": 75.47
     }
   ]
 }
