@@ -1,9 +1,9 @@
 {
   "last_scan_run": {
-    "timestamp": "2026-12-03 12:46 IST",
-    "date": "2026-12-03",
-    "new_stocks": 4,
-    "total": 276
+    "timestamp": "2026-12-04 19:19 IST",
+    "date": "2026-12-04",
+    "new_stocks": 1,
+    "total": 277
   },
   "stocks": [
     {
@@ -6675,6 +6675,23 @@
       "in_entry_zone": false,
       "ltp_updated_at": "2026-12-04T17:30:49.004543",
       "in_place_order_zone": false
+    },
+    {
+      "ticker": "SAKSOFT",
+      "company": "SAKSOFT",
+      "added_date": "2026-12-04",
+      "gain_pct": 19.99,
+      "close_price": 141.27,
+      "prev_close": 117.73,
+      "prev_day_low": 116.61,
+      "alert_threshold": 122.44,
+      "sl_price": 111.95,
+      "target_price": 134.1,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 217.33,
+      "week_52_low": 107.59
     }
   ]
 }
