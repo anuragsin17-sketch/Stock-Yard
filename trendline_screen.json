@@ -849,7 +849,7 @@
     "wickTouches": 18,
     "timeframe": "monthly",
     "signalType": "TRENDLINE",
-    "week52High": 152841.59,
+    "week52High": 152841.61,
     "week52Low": 115187.3,
     "positionSizing": {
       "allocatedAmount": 50000.0,
@@ -862,14 +862,14 @@
       "23.6%": 137474.85,
       "38.2%": 121495.4,
       "50.0%": 108580.5,
-      "61.8%": 95665.6,
+      "61.8%": 95665.59,
       "78.6%": 77278.28,
       "100.0%": 53856.34
     },
     "fibMatchLevel": null,
     "fibMatchPrice": null,
     "fibMatchDistancePct": null,
-    "trendlineSlope": 1162.9177,
+    "trendlineSlope": 1162.9175,
     "anchor1Date": "2022-02",
     "anchor2Date": "2026-05"
   },
@@ -1961,7 +1961,7 @@
       "pivotTargetExit": 16020.37
     },
     "fibonacciLevels": {
-      "23.6%": 14026.76,
+      "23.6%": 14026.75,
       "38.2%": 12065.32,
       "50.0%": 10480.06,
       "61.8%": 8894.79,
@@ -2018,7 +2018,7 @@
     "currentPrice": 11507.0,
     "ema50": null,
     "ema200": null,
-    "triggerPrice": 11124.44,
+    "triggerPrice": 11124.43,
     "distanceRemaining": 2.52,
     "signalStatus": "WATCHLIST",
     "notificationTrigger": false,
@@ -2032,9 +2032,9 @@
     "positionSizing": {
       "allocatedAmount": 50000.0,
       "sharesToBuy": 4,
-      "entryPrice": 11124.44,
+      "entryPrice": 11124.43,
       "strictStopLoss": 10234.48,
-      "pivotTargetExit": 13683.06
+      "pivotTargetExit": 13683.05
     },
     "fibonacciLevels": {
       "23.6%": 11384.48,
@@ -2047,7 +2047,7 @@
     "fibMatchLevel": null,
     "fibMatchPrice": null,
     "fibMatchDistancePct": null,
-    "trendlineSlope": 123.3003,
+    "trendlineSlope": 123.3002,
     "anchor1Date": "2020-10",
     "anchor2Date": "2024-06"
   },
@@ -2164,6 +2164,44 @@
     "trendlineSlope": 56.1017,
     "anchor1Date": "2022-06",
     "anchor2Date": "2026-06"
+  },
+  {
+    "ticker": "SJVN",
+    "currentPrice": 53.82,
+    "ema50": null,
+    "ema200": null,
+    "triggerPrice": 55.23,
+    "distanceRemaining": 2.84,
+    "signalStatus": "WATCHLIST",
+    "notificationTrigger": false,
+    "confluenceScore": 10,
+    "patternZone": "Trendline touch only",
+    "wickTouches": 9,
+    "timeframe": "monthly",
+    "signalType": "TRENDLINE",
+    "week52High": 86.98,
+    "week52Low": 46.08,
+    "positionSizing": {
+      "allocatedAmount": 50000.0,
+      "sharesToBuy": 905,
+      "entryPrice": 55.23,
+      "strictStopLoss": 50.81,
+      "pivotTargetExit": 67.93
+    },
+    "fibonacciLevels": {
+      "23.6%": 128.68,
+      "38.2%": 107.07,
+      "50.0%": 89.61,
+      "61.8%": 72.15,
+      "78.6%": 47.28,
+      "100.0%": 15.62
+    },
+    "fibMatchLevel": null,
+    "fibMatchPrice": null,
+    "fibMatchDistancePct": null,
+    "trendlineSlope": 0.59,
+    "anchor1Date": "2022-05",
+    "anchor2Date": "2023-03"
   },
   {
     "ticker": "LLOYDSME",
@@ -2432,44 +2470,6 @@
     "anchor2Date": "2026-04"
   },
   {
-    "ticker": "GODFRYPHLP",
-    "currentPrice": 1761.0,
-    "ema50": null,
-    "ema200": null,
-    "triggerPrice": 1690.0,
-    "distanceRemaining": 3.46,
-    "signalStatus": "MONITORING",
-    "notificationTrigger": false,
-    "confluenceScore": 10,
-    "patternZone": "Trendline touch only",
-    "wickTouches": 8,
-    "timeframe": "monthly",
-    "signalType": "TRENDLINE",
-    "week52High": 2699.09,
-    "week52Low": 1632.18,
-    "positionSizing": {
-      "allocatedAmount": 50000.0,
-      "sharesToBuy": 29,
-      "entryPrice": 1690.0,
-      "strictStopLoss": 1554.8,
-      "pivotTargetExit": 2078.7
-    },
-    "fibonacciLevels": {
-      "23.6%": 3003.74,
-      "38.2%": 2482.04,
-      "50.0%": 2060.39,
-      "61.8%": 1638.75,
-      "78.6%": 1038.44,
-      "100.0%": 273.75
-    },
-    "fibMatchLevel": null,
-    "fibMatchPrice": null,
-    "fibMatchDistancePct": null,
-    "trendlineSlope": 28.9092,
-    "anchor1Date": "2023-07",
-    "anchor2Date": "2026-10"
-  },
-  {
     "ticker": "ENDURANCE",
     "currentPrice": 2525.7,
     "ema50": null,
@@ -2506,6 +2506,44 @@
     "trendlineSlope": 36.3399,
     "anchor1Date": "2025-03",
     "anchor2Date": "2026-04"
+  },
+  {
+    "ticker": "GODFRYPHLP",
+    "currentPrice": 1761.0,
+    "ema50": null,
+    "ema200": null,
+    "triggerPrice": 1688.56,
+    "distanceRemaining": 3.54,
+    "signalStatus": "MONITORING",
+    "notificationTrigger": false,
+    "confluenceScore": 10,
+    "patternZone": "Trendline touch only",
+    "wickTouches": 8,
+    "timeframe": "monthly",
+    "signalType": "TRENDLINE",
+    "week52High": 2699.09,
+    "week52Low": 1632.18,
+    "positionSizing": {
+      "allocatedAmount": 50000.0,
+      "sharesToBuy": 29,
+      "entryPrice": 1688.56,
+      "strictStopLoss": 1553.48,
+      "pivotTargetExit": 2076.93
+    },
+    "fibonacciLevels": {
+      "23.6%": 3003.74,
+      "38.2%": 2482.04,
+      "50.0%": 2060.39,
+      "61.8%": 1638.75,
+      "78.6%": 1038.44,
+      "100.0%": 273.75
+    },
+    "fibMatchLevel": null,
+    "fibMatchPrice": null,
+    "fibMatchDistancePct": null,
+    "trendlineSlope": 28.1865,
+    "anchor1Date": "2023-06",
+    "anchor2Date": "2026-10"
   },
   {
     "ticker": "NHPC",
@@ -3026,7 +3064,7 @@
     },
     "fibonacciLevels": {
       "23.6%": 3303.68,
-      "38.2%": 3146.26,
+      "38.2%": 3146.25,
       "50.0%": 3019.02,
       "61.8%": 2891.78,
       "78.6%": 2710.63,
@@ -3407,7 +3445,7 @@
     "fibonacciLevels": {
       "23.6%": 50172.84,
       "38.2%": 44372.61,
-      "50.0%": 39684.75,
+      "50.0%": 39684.76,
       "61.8%": 34996.9,
       "78.6%": 28322.66,
       "100.0%": 19820.96
@@ -3520,7 +3558,7 @@
     },
     "fibonacciLevels": {
       "23.6%": 42668.39,
-      "38.2%": 37383.07,
+      "38.2%": 37383.06,
       "50.0%": 33111.36,
       "61.8%": 28839.66,
       "78.6%": 22757.91,
@@ -3652,7 +3690,7 @@
     "currentPrice": 898.7,
     "ema50": null,
     "ema200": null,
-    "triggerPrice": 940.4,
+    "triggerPrice": 940.39,
     "distanceRemaining": 4.43,
     "signalStatus": "WATCHLIST",
     "notificationTrigger": false,
@@ -3666,20 +3704,20 @@
     "positionSizing": {
       "allocatedAmount": 50000.0,
       "sharesToBuy": 53,
-      "entryPrice": 940.4,
-      "strictStopLoss": 865.17,
-      "pivotTargetExit": 1156.69
+      "entryPrice": 940.39,
+      "strictStopLoss": 865.16,
+      "pivotTargetExit": 1156.68
     },
     "fibonacciLevels": {
       "23.6%": 1225.0,
       "38.2%": 1067.6,
-      "50.0%": 940.4,
+      "50.0%": 940.39,
       "61.8%": 813.19,
       "78.6%": 632.08,
       "100.0%": 401.38
     },
     "fibMatchLevel": "50.0%",
-    "fibMatchPrice": 940.4,
+    "fibMatchPrice": 940.39,
     "fibMatchDistancePct": 4.43,
     "trendlineSlope": 6.265306,
     "anchor1Date": "2022-03",
@@ -4246,7 +4284,7 @@
       "50.0%": 23686.29,
       "61.8%": 21650.1,
       "78.6%": 18751.13,
-      "100.0%": 15058.39
+      "100.0%": 15058.38
     },
     "fibMatchLevel": "50.0%",
     "fibMatchPrice": 24007.86,
