@@ -1,9 +1,9 @@
 {
   "last_scan_run": {
-    "timestamp": "2026-12-10 01:00 IST",
-    "date": "2026-12-09",
-    "new_stocks": 7,
-    "total": 264
+    "timestamp": "2026-12-11 03:42 IST",
+    "date": "2026-12-10",
+    "new_stocks": 6,
+    "total": 270
   },
   "stocks": [
     {
@@ -6309,6 +6309,108 @@
       "in_entry_zone": false,
       "ltp_updated_at": "2026-12-10T17:59:59.272001",
       "in_place_order_zone": false
+    },
+    {
+      "ticker": "ENCUBE",
+      "company": "ENCUBE",
+      "added_date": "2026-12-10",
+      "gain_pct": 51.71,
+      "close_price": 996.75,
+      "prev_close": 657.0,
+      "prev_day_low": 889.84,
+      "alert_threshold": 934.33,
+      "sl_price": 854.25,
+      "target_price": 1023.32,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 991.05,
+      "week_52_low": 991.05
+    },
+    {
+      "ticker": "HPL",
+      "company": "HPL",
+      "added_date": "2026-12-10",
+      "gain_pct": 20.0,
+      "close_price": 288.4,
+      "prev_close": 240.34,
+      "prev_day_low": 234.22,
+      "alert_threshold": 245.93,
+      "sl_price": 224.85,
+      "target_price": 269.35,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 416.5,
+      "week_52_low": 223.6
+    },
+    {
+      "ticker": "BEARDSELL",
+      "company": "BEARDSELL",
+      "added_date": "2026-12-10",
+      "gain_pct": 19.12,
+      "close_price": 31.78,
+      "prev_close": 26.68,
+      "prev_day_low": 25.98,
+      "alert_threshold": 27.28,
+      "sl_price": 24.94,
+      "target_price": 29.88,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 33.05,
+      "week_52_low": 20.02
+    },
+    {
+      "ticker": "SHRIKRISH",
+      "company": "SHRIKRISH",
+      "added_date": "2026-12-10",
+      "gain_pct": 15.25,
+      "close_price": 36.87,
+      "prev_close": 31.99,
+      "prev_day_low": 33.32,
+      "alert_threshold": 34.99,
+      "sl_price": 31.99,
+      "target_price": 38.32,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 42.87,
+      "week_52_low": 29.01
+    },
+    {
+      "ticker": "CHEMPLASTS",
+      "company": "CHEMPLASTS",
+      "added_date": "2026-12-10",
+      "gain_pct": 13.01,
+      "close_price": 351.35,
+      "prev_close": 310.9,
+      "prev_day_low": 301.15,
+      "alert_threshold": 316.21,
+      "sl_price": 289.1,
+      "target_price": 346.32,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 356.15,
+      "week_52_low": 161.0
+    },
+    {
+      "ticker": "CMLL",
+      "company": "CMLL",
+      "added_date": "2026-12-10",
+      "gain_pct": 12.29,
+      "close_price": 610.8,
+      "prev_close": 543.95,
+      "prev_day_low": 526.06,
+      "alert_threshold": 552.36,
+      "sl_price": 505.02,
+      "target_price": 604.97,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 653.0,
+      "week_52_low": 460.0
     }
   ]
 }
