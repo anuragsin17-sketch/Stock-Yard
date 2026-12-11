@@ -147,7 +147,7 @@
     "fibMatchLevel": null,
     "fibMatchPrice": null,
     "fibMatchDistancePct": null,
-    "trendlineSlope": 156.6019,
+    "trendlineSlope": 156.602,
     "anchor1Date": "2025-04",
     "anchor2Date": "2026-10"
   },
@@ -1334,7 +1334,7 @@
     "currentPrice": 2572.7,
     "ema50": null,
     "ema200": null,
-    "triggerPrice": 2468.45,
+    "triggerPrice": 2468.44,
     "distanceRemaining": 1.79,
     "signalStatus": "WATCHLIST",
     "notificationTrigger": false,
@@ -1348,9 +1348,9 @@
     "positionSizing": {
       "allocatedAmount": 50000.0,
       "sharesToBuy": 20,
-      "entryPrice": 2468.45,
-      "strictStopLoss": 2270.97,
-      "pivotTargetExit": 3036.19
+      "entryPrice": 2468.44,
+      "strictStopLoss": 2270.96,
+      "pivotTargetExit": 3036.18
     },
     "fibonacciLevels": {
       "23.6%": 2963.17,
@@ -2854,7 +2854,7 @@
     "currentPrice": 4247.6,
     "ema50": null,
     "ema200": null,
-    "triggerPrice": 4283.12,
+    "triggerPrice": 4283.11,
     "distanceRemaining": 4.63,
     "signalStatus": "MONITORING",
     "notificationTrigger": false,
@@ -2868,9 +2868,9 @@
     "positionSizing": {
       "allocatedAmount": 50000.0,
       "sharesToBuy": 11,
-      "entryPrice": 4283.12,
-      "strictStopLoss": 3940.47,
-      "pivotTargetExit": 5268.24
+      "entryPrice": 4283.11,
+      "strictStopLoss": 3940.46,
+      "pivotTargetExit": 5268.23
     },
     "fibonacciLevels": {
       "23.6%": 4544.8,
@@ -3000,44 +3000,6 @@
     "trendlineSlope": 0.335074,
     "anchor1Date": "2020-09",
     "anchor2Date": "2026-04"
-  },
-  {
-    "ticker": "ICICIPRULI",
-    "currentPrice": 462.5,
-    "ema50": null,
-    "ema200": null,
-    "triggerPrice": 461.56,
-    "distanceRemaining": 0.2,
-    "signalStatus": "WATCHLIST",
-    "notificationTrigger": false,
-    "confluenceScore": 9,
-    "patternZone": "Fib 78.6% support",
-    "wickTouches": null,
-    "timeframe": "monthly",
-    "signalType": "FIBONACCI",
-    "week52High": null,
-    "week52Low": null,
-    "positionSizing": {
-      "allocatedAmount": 50000.0,
-      "sharesToBuy": 108,
-      "entryPrice": 461.56,
-      "strictStopLoss": 424.64,
-      "pivotTargetExit": 567.72
-    },
-    "fibonacciLevels": {
-      "23.6%": 510.82,
-      "38.2%": 497.74,
-      "50.0%": 487.18,
-      "61.8%": 476.61,
-      "78.6%": 461.56,
-      "100.0%": 442.4
-    },
-    "fibMatchLevel": "78.6%",
-    "fibMatchPrice": 461.56,
-    "fibMatchDistancePct": 0.2,
-    "trendlineSlope": null,
-    "anchor1Date": null,
-    "anchor2Date": null
   },
   {
     "ticker": "MAZDOCK",
@@ -3178,7 +3140,7 @@
     },
     "fibonacciLevels": {
       "23.6%": 3303.68,
-      "38.2%": 3146.25,
+      "38.2%": 3146.26,
       "50.0%": 3019.02,
       "61.8%": 2891.78,
       "78.6%": 2710.63,
@@ -3225,6 +3187,44 @@
     "fibMatchLevel": "61.8%",
     "fibMatchPrice": 343.46,
     "fibMatchDistancePct": 1.24,
+    "trendlineSlope": null,
+    "anchor1Date": null,
+    "anchor2Date": null
+  },
+  {
+    "ticker": "ICICIPRULI",
+    "currentPrice": 454.8,
+    "ema50": null,
+    "ema200": null,
+    "triggerPrice": 461.56,
+    "distanceRemaining": 1.47,
+    "signalStatus": "WATCHLIST",
+    "notificationTrigger": false,
+    "confluenceScore": 9,
+    "patternZone": "Fib 78.6% support",
+    "wickTouches": null,
+    "timeframe": "monthly",
+    "signalType": "FIBONACCI",
+    "week52High": null,
+    "week52Low": null,
+    "positionSizing": {
+      "allocatedAmount": 50000.0,
+      "sharesToBuy": 108,
+      "entryPrice": 461.56,
+      "strictStopLoss": 424.64,
+      "pivotTargetExit": 567.72
+    },
+    "fibonacciLevels": {
+      "23.6%": 510.82,
+      "38.2%": 497.74,
+      "50.0%": 487.18,
+      "61.8%": 476.61,
+      "78.6%": 461.56,
+      "100.0%": 442.4
+    },
+    "fibMatchLevel": "78.6%",
+    "fibMatchPrice": 461.56,
+    "fibMatchDistancePct": 1.47,
     "trendlineSlope": null,
     "anchor1Date": null,
     "anchor2Date": null
@@ -3334,7 +3334,7 @@
       "50.0%": 39684.75,
       "61.8%": 34996.9,
       "78.6%": 28322.66,
-      "100.0%": 19820.95
+      "100.0%": 19820.96
     },
     "fibMatchLevel": "78.6%",
     "fibMatchPrice": 28322.66,
@@ -3748,7 +3748,7 @@
     },
     "fibonacciLevels": {
       "23.6%": 42668.39,
-      "38.2%": 37383.07,
+      "38.2%": 37383.06,
       "50.0%": 33111.36,
       "61.8%": 28839.66,
       "78.6%": 22757.91,
@@ -4128,11 +4128,11 @@
     },
     "fibonacciLevels": {
       "23.6%": 28241.82,
-      "38.2%": 25722.47,
+      "38.2%": 25722.48,
       "50.0%": 23686.29,
       "61.8%": 21650.1,
       "78.6%": 18751.13,
-      "100.0%": 15058.39
+      "100.0%": 15058.38
     },
     "fibMatchLevel": "50.0%",
     "fibMatchPrice": 24007.86,
