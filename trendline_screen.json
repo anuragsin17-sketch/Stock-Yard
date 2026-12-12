@@ -1486,7 +1486,7 @@
     "currentPrice": 129535.0,
     "ema50": null,
     "ema200": null,
-    "triggerPrice": 129925.01,
+    "triggerPrice": 129925.0,
     "distanceRemaining": 1.94,
     "signalStatus": "WATCHLIST",
     "notificationTrigger": false,
@@ -1500,9 +1500,9 @@
     "positionSizing": {
       "allocatedAmount": 50000.0,
       "sharesToBuy": 1,
-      "entryPrice": 129925.01,
-      "strictStopLoss": 119531.01,
-      "pivotTargetExit": 159807.76
+      "entryPrice": 129925.0,
+      "strictStopLoss": 119531.0,
+      "pivotTargetExit": 159807.75
     },
     "fibonacciLevels": {
       "23.6%": 137474.85,
@@ -1515,7 +1515,7 @@
     "fibMatchLevel": null,
     "fibMatchPrice": null,
     "fibMatchDistancePct": null,
-    "trendlineSlope": 1162.9176,
+    "trendlineSlope": 1162.9174,
     "anchor1Date": "2022-02",
     "anchor2Date": "2026-05"
   },
@@ -2465,7 +2465,7 @@
     "fibMatchLevel": null,
     "fibMatchPrice": null,
     "fibMatchDistancePct": null,
-    "trendlineSlope": 204.6752,
+    "trendlineSlope": 204.6753,
     "anchor1Date": "2022-02",
     "anchor2Date": "2026-04"
   },
@@ -2774,44 +2774,6 @@
     "anchor2Date": "2026-10"
   },
   {
-    "ticker": "NHPC",
-    "currentPrice": 77.06,
-    "ema50": null,
-    "ema200": null,
-    "triggerPrice": 80.16,
-    "distanceRemaining": 4.37,
-    "signalStatus": "MONITORING",
-    "notificationTrigger": false,
-    "confluenceScore": 10,
-    "patternZone": "Trendline touch only",
-    "wickTouches": 25,
-    "timeframe": "monthly",
-    "signalType": "TRENDLINE",
-    "week52High": 86.59,
-    "week52Low": 68.79,
-    "positionSizing": {
-      "allocatedAmount": 50000.0,
-      "sharesToBuy": 623,
-      "entryPrice": 80.16,
-      "strictStopLoss": 73.75,
-      "pivotTargetExit": 98.6
-    },
-    "fibonacciLevels": {
-      "23.6%": 89.49,
-      "38.2%": 75.23,
-      "50.0%": 63.71,
-      "61.8%": 52.19,
-      "78.6%": 35.78,
-      "100.0%": 14.89
-    },
-    "fibMatchLevel": null,
-    "fibMatchPrice": null,
-    "fibMatchDistancePct": null,
-    "trendlineSlope": 0.9701,
-    "anchor1Date": "2022-02",
-    "anchor2Date": "2026-03"
-  },
-  {
     "ticker": "GICRE",
     "currentPrice": 336.45,
     "ema50": null,
@@ -2848,6 +2810,44 @@
     "trendlineSlope": 4.1367,
     "anchor1Date": "2022-06",
     "anchor2Date": "2026-10"
+  },
+  {
+    "ticker": "NHPC",
+    "currentPrice": 77.06,
+    "ema50": null,
+    "ema200": null,
+    "triggerPrice": 80.34,
+    "distanceRemaining": 4.59,
+    "signalStatus": "MONITORING",
+    "notificationTrigger": false,
+    "confluenceScore": 10,
+    "patternZone": "Trendline touch only",
+    "wickTouches": 25,
+    "timeframe": "monthly",
+    "signalType": "TRENDLINE",
+    "week52High": 86.59,
+    "week52Low": 68.79,
+    "positionSizing": {
+      "allocatedAmount": 50000.0,
+      "sharesToBuy": 622,
+      "entryPrice": 80.34,
+      "strictStopLoss": 73.91,
+      "pivotTargetExit": 98.82
+    },
+    "fibonacciLevels": {
+      "23.6%": 89.49,
+      "38.2%": 75.23,
+      "50.0%": 63.71,
+      "61.8%": 52.19,
+      "78.6%": 35.78,
+      "100.0%": 14.89
+    },
+    "fibMatchLevel": null,
+    "fibMatchPrice": null,
+    "fibMatchDistancePct": null,
+    "trendlineSlope": 0.9903,
+    "anchor1Date": "2022-03",
+    "anchor2Date": "2026-03"
   },
   {
     "ticker": "SUNDARMFIN",
@@ -2950,7 +2950,7 @@
     },
     "fibonacciLevels": {
       "23.6%": 3303.68,
-      "38.2%": 3146.26,
+      "38.2%": 3146.25,
       "50.0%": 3019.02,
       "61.8%": 2891.78,
       "78.6%": 2710.63,
@@ -3633,8 +3633,8 @@
       "pivotTargetExit": 40726.97
     },
     "fibonacciLevels": {
-      "23.6%": 42668.39,
-      "38.2%": 37383.06,
+      "23.6%": 42668.4,
+      "38.2%": 37383.07,
       "50.0%": 33111.36,
       "61.8%": 28839.66,
       "78.6%": 22757.91,
@@ -3976,16 +3976,16 @@
     },
     "fibonacciLevels": {
       "23.6%": 28241.82,
-      "38.2%": 25722.48,
+      "38.2%": 25722.47,
       "50.0%": 23686.29,
-      "61.8%": 21650.11,
+      "61.8%": 21650.1,
       "78.6%": 18751.13,
       "100.0%": 15058.39
     },
     "fibMatchLevel": "50.0%",
     "fibMatchPrice": 24007.86,
     "fibMatchDistancePct": 0.51,
-    "trendlineSlope": 71.5589,
+    "trendlineSlope": 71.5588,
     "anchor1Date": "2020-09",
     "anchor2Date": "2026-03"
   },
