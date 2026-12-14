@@ -25,7 +25,7 @@
       "ltp": 40.06,
       "dist_pct": -5.87,
       "in_entry_zone": true,
-      "ltp_updated_at": "2026-12-14T20:16:44.273444",
+      "ltp_updated_at": "2026-12-14T21:45:52.998169",
       "in_place_order_zone": false,
       "place_order_entry_at": "2026-11-06T10:46:35.968225",
       "place_order_entry_ltp": 42.72,
@@ -290,10 +290,10 @@
       "alert_sent_at": "2026-10-30T09:56:07.698373",
       "week_52_high": 142.81,
       "week_52_low": 100.4,
-      "ltp": 105.82,
-      "dist_pct": 6.27,
+      "ltp": 104.97,
+      "dist_pct": 5.41,
       "in_entry_zone": false,
-      "ltp_updated_at": "2026-12-12T03:00:34.372347",
+      "ltp_updated_at": "2026-12-14T21:45:52.998197",
       "in_place_order_zone": false,
       "place_order_entry_at": "2026-10-30T09:56:07.698373",
       "place_order_entry_ltp": 99.01,
@@ -673,7 +673,7 @@
       "ltp": 79.14,
       "dist_pct": 7.37,
       "in_entry_zone": false,
-      "ltp_updated_at": "2026-12-14T20:16:44.273490",
+      "ltp_updated_at": "2026-12-14T21:45:52.998215",
       "in_place_order_zone": false
     },
     {
@@ -1180,10 +1180,10 @@
       "alert_sent_at": null,
       "week_52_high": 1211.0,
       "week_52_low": 1013.7,
-      "ltp": 1490.6,
-      "dist_pct": 50.05,
+      "ltp": 1487.3,
+      "dist_pct": 49.71,
       "in_entry_zone": false,
-      "ltp_updated_at": "2026-12-12T03:00:34.372405",
+      "ltp_updated_at": "2026-12-14T21:45:52.998260",
       "in_place_order_zone": false
     },
     {
@@ -1490,10 +1490,10 @@
       "alert_sent_at": null,
       "week_52_high": 492.7,
       "week_52_low": 346.65,
-      "ltp": 499.55,
-      "dist_pct": 26.22,
+      "ltp": 495.75,
+      "dist_pct": 25.26,
       "in_entry_zone": false,
-      "ltp_updated_at": "2026-12-12T03:00:34.372421",
+      "ltp_updated_at": "2026-12-14T21:45:52.998279",
       "in_place_order_zone": false
     },
     {
@@ -1788,10 +1788,10 @@
       "alert_sent_at": null,
       "week_52_high": 168.87,
       "week_52_low": 127.4,
-      "ltp": 226.93,
-      "dist_pct": 61.88,
+      "ltp": 226.72,
+      "dist_pct": 61.73,
       "in_entry_zone": false,
-      "ltp_updated_at": "2026-12-12T03:00:34.372435",
+      "ltp_updated_at": "2026-12-14T21:45:52.998296",
       "in_place_order_zone": false
     },
     {
@@ -2023,7 +2023,7 @@
       "ltp": 187.87,
       "dist_pct": -1.69,
       "in_entry_zone": true,
-      "ltp_updated_at": "2026-12-14T20:16:44.273568",
+      "ltp_updated_at": "2026-12-14T21:45:52.998311",
       "in_place_order_zone": true,
       "place_order_entry_at": "2026-12-04T06:44:18.041469",
       "place_order_entry_ltp": 193.98,
@@ -2562,10 +2562,10 @@
       "alert_sent_at": null,
       "week_52_high": 426.1,
       "week_52_low": 355.1,
-      "ltp": 461.45,
-      "dist_pct": 32.6,
+      "ltp": 449.25,
+      "dist_pct": 29.09,
       "in_entry_zone": false,
-      "ltp_updated_at": "2026-12-12T03:00:34.372471",
+      "ltp_updated_at": "2026-12-14T21:45:52.998334",
       "in_place_order_zone": false
     },
     {
@@ -6089,7 +6089,7 @@
       "ltp": 971.5,
       "dist_pct": 9.18,
       "in_entry_zone": false,
-      "ltp_updated_at": "2026-12-14T20:16:44.273711",
+      "ltp_updated_at": "2026-12-14T21:45:52.998452",
       "in_place_order_zone": false
     },
     {
@@ -6196,7 +6196,7 @@
       "ltp": 107.92,
       "dist_pct": 44.9,
       "in_entry_zone": false,
-      "ltp_updated_at": "2026-12-14T20:16:44.273720",
+      "ltp_updated_at": "2026-12-14T21:45:52.998459",
       "in_place_order_zone": false
     },
     {
@@ -6218,7 +6218,7 @@
       "ltp": 756.5,
       "dist_pct": 10.28,
       "in_entry_zone": false,
-      "ltp_updated_at": "2026-12-14T20:16:44.273725",
+      "ltp_updated_at": "2026-12-14T21:45:52.998463",
       "in_place_order_zone": false
     },
     {
