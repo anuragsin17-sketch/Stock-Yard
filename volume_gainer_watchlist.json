@@ -22,10 +22,10 @@
       "alert_sent_at": "2026-11-06T10:46:35.968225",
       "week_52_high": 88.0,
       "week_52_low": 35.1,
-      "ltp": 41.15,
-      "dist_pct": -3.31,
+      "ltp": 40.06,
+      "dist_pct": -5.87,
       "in_entry_zone": true,
-      "ltp_updated_at": "2026-12-12T03:23:19.083566",
+      "ltp_updated_at": "2026-12-14T18:59:45.683503",
       "in_place_order_zone": false,
       "place_order_entry_at": "2026-11-06T10:46:35.968225",
       "place_order_entry_ltp": 42.72,
@@ -670,10 +670,10 @@
       "alert_sent_at": null,
       "week_52_high": 91.3,
       "week_52_low": 57.15,
-      "ltp": 80.22,
-      "dist_pct": 8.83,
+      "ltp": 79.14,
+      "dist_pct": 7.37,
       "in_entry_zone": false,
-      "ltp_updated_at": "2026-12-12T03:23:19.083602",
+      "ltp_updated_at": "2026-12-14T18:59:45.683543",
       "in_place_order_zone": false
     },
     {
@@ -2020,10 +2020,10 @@
       "alert_sent_at": "2026-12-04T06:44:18.041469",
       "week_52_high": 415.0,
       "week_52_low": 180.0,
-      "ltp": 188.15,
-      "dist_pct": -1.54,
+      "ltp": 187.87,
+      "dist_pct": -1.69,
       "in_entry_zone": true,
-      "ltp_updated_at": "2026-12-12T03:23:19.083680",
+      "ltp_updated_at": "2026-12-14T18:59:45.683635",
       "in_place_order_zone": true,
       "place_order_entry_at": "2026-12-04T06:44:18.041469",
       "place_order_entry_ltp": 193.98,
@@ -6086,10 +6086,10 @@
       "alert_sent_at": null,
       "week_52_high": 991.05,
       "week_52_low": 991.05,
-      "ltp": 979.7,
-      "dist_pct": 10.1,
+      "ltp": 971.5,
+      "dist_pct": 9.18,
       "in_entry_zone": false,
-      "ltp_updated_at": "2026-12-12T03:23:19.083816",
+      "ltp_updated_at": "2026-12-14T18:59:45.683863",
       "in_place_order_zone": false
     },
     {
@@ -6192,7 +6192,12 @@
       "alerted": false,
       "alert_sent_at": null,
       "week_52_high": 89.94,
-      "week_52_low": 76.0
+      "week_52_low": 76.0,
+      "ltp": 107.92,
+      "dist_pct": 44.9,
+      "in_entry_zone": false,
+      "ltp_updated_at": "2026-12-14T18:59:45.683884",
+      "in_place_order_zone": false
     },
     {
       "ticker": "TMCINDIA",
@@ -6209,7 +6214,12 @@
       "alerted": false,
       "alert_sent_at": null,
       "week_52_high": 770.0,
-      "week_52_low": 700.0
+      "week_52_low": 700.0,
+      "ltp": 756.5,
+      "dist_pct": 10.28,
+      "in_entry_zone": false,
+      "ltp_updated_at": "2026-12-14T18:59:45.683894",
+      "in_place_order_zone": false
     },
     {
       "ticker": "BANCOINDIA",
