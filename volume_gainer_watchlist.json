@@ -1,9 +1,9 @@
 {
   "last_scan_run": {
-    "timestamp": "2026-12-16 04:48 IST",
-    "date": "2026-12-15",
-    "new_stocks": 5,
-    "total": 250
+    "timestamp": "2026-12-16 19:59 IST",
+    "date": "2026-12-16",
+    "new_stocks": 6,
+    "total": 256
   },
   "stocks": [
     {
@@ -5917,6 +5917,108 @@
       "in_entry_zone": false,
       "ltp_updated_at": "2026-12-16T17:45:35.384999",
       "in_place_order_zone": false
+    },
+    {
+      "ticker": "INA",
+      "company": "INA",
+      "added_date": "2026-12-16",
+      "gain_pct": 19.99,
+      "close_price": 87.86,
+      "prev_close": 73.22,
+      "prev_day_low": 71.34,
+      "alert_threshold": 74.91,
+      "sl_price": 68.49,
+      "target_price": 82.04,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 161.81,
+      "week_52_low": 62.03
+    },
+    {
+      "ticker": "JAIBALAJI",
+      "company": "JAIBALAJI",
+      "added_date": "2026-12-16",
+      "gain_pct": 19.99,
+      "close_price": 68.02,
+      "prev_close": 56.69,
+      "prev_day_low": 57.82,
+      "alert_threshold": 60.71,
+      "sl_price": 55.51,
+      "target_price": 66.49,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 88.5,
+      "week_52_low": 53.65
+    },
+    {
+      "ticker": "WAKEFIT",
+      "company": "WAKEFIT",
+      "added_date": "2026-12-16",
+      "gain_pct": 17.44,
+      "close_price": 152.67,
+      "prev_close": 130.0,
+      "prev_day_low": 126.92,
+      "alert_threshold": 133.27,
+      "sl_price": 121.84,
+      "target_price": 145.96,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 224.0,
+      "week_52_low": 111.4
+    },
+    {
+      "ticker": "INCREDIBLE",
+      "company": "INCREDIBLE",
+      "added_date": "2026-12-16",
+      "gain_pct": 16.5,
+      "close_price": 32.62,
+      "prev_close": 28.0,
+      "prev_day_low": 26.61,
+      "alert_threshold": 27.94,
+      "sl_price": 25.55,
+      "target_price": 30.6,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 44.43,
+      "week_52_low": 27.15
+    },
+    {
+      "ticker": "ARROWGREEN",
+      "company": "ARROWGREEN",
+      "added_date": "2026-12-16",
+      "gain_pct": 15.34,
+      "close_price": 770.8,
+      "prev_close": 668.3,
+      "prev_day_low": 648.96,
+      "alert_threshold": 681.41,
+      "sl_price": 623.0,
+      "target_price": 746.3,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 952.75,
+      "week_52_low": 341.95
+    },
+    {
+      "ticker": "FIBERWEB",
+      "company": "FIBERWEB",
+      "added_date": "2026-12-16",
+      "gain_pct": 13.53,
+      "close_price": 28.53,
+      "prev_close": 25.13,
+      "prev_day_low": 24.31,
+      "alert_threshold": 25.53,
+      "sl_price": 23.34,
+      "target_price": 27.96,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 46.5,
+      "week_52_low": 23.16
     }
   ]
 }
