@@ -53,7 +53,7 @@
       "ltp": 78.47,
       "dist_pct": 6.46,
       "in_entry_zone": false,
-      "ltp_updated_at": "2026-12-16T00:48:35.407208",
+      "ltp_updated_at": "2026-12-16T01:57:54.958559",
       "in_place_order_zone": false
     },
     {
@@ -562,10 +562,10 @@
       "alert_sent_at": null,
       "week_52_high": 1211.0,
       "week_52_low": 1013.7,
-      "ltp": 1521.6,
-      "dist_pct": 53.17,
+      "ltp": 1531.4,
+      "dist_pct": 54.15,
       "in_entry_zone": false,
-      "ltp_updated_at": "2026-12-15T07:41:00.230588",
+      "ltp_updated_at": "2026-12-16T01:57:54.958596",
       "in_place_order_zone": false
     },
     {
@@ -876,10 +876,10 @@
       "alert_sent_at": null,
       "week_52_high": 492.7,
       "week_52_low": 346.65,
-      "ltp": 516.05,
-      "dist_pct": 30.39,
+      "ltp": 515.0,
+      "dist_pct": 30.13,
       "in_entry_zone": false,
-      "ltp_updated_at": "2026-12-15T07:41:00.230707",
+      "ltp_updated_at": "2026-12-16T01:57:54.958615",
       "in_place_order_zone": false
     },
     {
@@ -1174,10 +1174,10 @@
       "alert_sent_at": null,
       "week_52_high": 168.87,
       "week_52_low": 127.4,
-      "ltp": 225.71,
-      "dist_pct": 61.01,
+      "ltp": 224.45,
+      "dist_pct": 60.12,
       "in_entry_zone": false,
-      "ltp_updated_at": "2026-12-15T07:41:00.230816",
+      "ltp_updated_at": "2026-12-16T01:57:54.958631",
       "in_place_order_zone": false
     },
     {
@@ -1409,7 +1409,7 @@
       "ltp": 188.01,
       "dist_pct": -1.62,
       "in_entry_zone": true,
-      "ltp_updated_at": "2026-12-16T00:48:35.407271",
+      "ltp_updated_at": "2026-12-16T01:57:54.958645",
       "in_place_order_zone": true,
       "place_order_entry_at": "2026-12-15T07:16:40.322920",
       "place_order_entry_ltp": 187.75,
@@ -1948,10 +1948,10 @@
       "alert_sent_at": null,
       "week_52_high": 426.1,
       "week_52_low": 355.1,
-      "ltp": 445.85,
-      "dist_pct": 28.12,
+      "ltp": 438.85,
+      "dist_pct": 26.11,
       "in_entry_zone": false,
-      "ltp_updated_at": "2026-12-15T07:41:00.231082",
+      "ltp_updated_at": "2026-12-16T01:57:54.958693",
       "in_place_order_zone": false
     },
     {
@@ -5519,7 +5519,7 @@
       "ltp": 958.7,
       "dist_pct": 7.74,
       "in_entry_zone": false,
-      "ltp_updated_at": "2026-12-16T00:48:35.407496",
+      "ltp_updated_at": "2026-12-16T01:57:54.958936",
       "in_place_order_zone": false
     },
     {
