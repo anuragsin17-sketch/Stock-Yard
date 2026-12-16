@@ -147,7 +147,7 @@
     "fibMatchLevel": null,
     "fibMatchPrice": null,
     "fibMatchDistancePct": null,
-    "trendlineSlope": 156.602,
+    "trendlineSlope": 156.6019,
     "anchor1Date": "2025-04",
     "anchor2Date": "2026-10"
   },
@@ -1135,7 +1135,7 @@
     "fibMatchLevel": null,
     "fibMatchPrice": null,
     "fibMatchDistancePct": null,
-    "trendlineSlope": 14.1664,
+    "trendlineSlope": 14.1665,
     "anchor1Date": "2022-05",
     "anchor2Date": "2023-03"
   },
@@ -1315,11 +1315,11 @@
       "pivotTargetExit": 159807.76
     },
     "fibonacciLevels": {
-      "23.6%": 137474.85,
-      "38.2%": 121495.4,
-      "50.0%": 108580.5,
-      "61.8%": 95665.6,
-      "78.6%": 77278.28,
+      "23.6%": 137474.84,
+      "38.2%": 121495.39,
+      "50.0%": 108580.49,
+      "61.8%": 95665.59,
+      "78.6%": 77278.27,
       "100.0%": 53856.34
     },
     "fibMatchLevel": null,
@@ -1553,7 +1553,7 @@
     "fibMatchLevel": null,
     "fibMatchPrice": null,
     "fibMatchDistancePct": null,
-    "trendlineSlope": 123.3002,
+    "trendlineSlope": 123.3003,
     "anchor1Date": "2020-10",
     "anchor2Date": "2024-06"
   },
@@ -1581,7 +1581,7 @@
       "pivotTargetExit": 16020.37
     },
     "fibonacciLevels": {
-      "23.6%": 14026.75,
+      "23.6%": 14026.76,
       "38.2%": 12065.32,
       "50.0%": 10480.06,
       "61.8%": 8894.79,
@@ -2740,7 +2740,7 @@
     "currentPrice": 4237.5,
     "ema50": null,
     "ema200": null,
-    "triggerPrice": 4283.12,
+    "triggerPrice": 4283.11,
     "distanceRemaining": 4.63,
     "signalStatus": "MONITORING",
     "notificationTrigger": false,
@@ -2754,9 +2754,9 @@
     "positionSizing": {
       "allocatedAmount": 50000.0,
       "sharesToBuy": 11,
-      "entryPrice": 4283.12,
-      "strictStopLoss": 3940.47,
-      "pivotTargetExit": 5268.24
+      "entryPrice": 4283.11,
+      "strictStopLoss": 3940.46,
+      "pivotTargetExit": 5268.23
     },
     "fibonacciLevels": {
       "23.6%": 4544.8,
@@ -2837,7 +2837,7 @@
     "fibonacciLevels": {
       "23.6%": 50172.84,
       "38.2%": 44372.61,
-      "50.0%": 39684.76,
+      "50.0%": 39684.75,
       "61.8%": 34996.9,
       "78.6%": 28322.66,
       "100.0%": 19820.96
@@ -3026,7 +3026,7 @@
     },
     "fibonacciLevels": {
       "23.6%": 3303.68,
-      "38.2%": 3146.25,
+      "38.2%": 3146.26,
       "50.0%": 3019.02,
       "61.8%": 2891.78,
       "78.6%": 2710.63,
@@ -3538,7 +3538,7 @@
     "currentPrice": 906.5,
     "ema50": null,
     "ema200": null,
-    "triggerPrice": 940.39,
+    "triggerPrice": 940.4,
     "distanceRemaining": 3.6,
     "signalStatus": "WATCHLIST",
     "notificationTrigger": false,
@@ -3552,20 +3552,20 @@
     "positionSizing": {
       "allocatedAmount": 50000.0,
       "sharesToBuy": 53,
-      "entryPrice": 940.39,
-      "strictStopLoss": 865.16,
-      "pivotTargetExit": 1156.68
+      "entryPrice": 940.4,
+      "strictStopLoss": 865.17,
+      "pivotTargetExit": 1156.69
     },
     "fibonacciLevels": {
       "23.6%": 1225.0,
       "38.2%": 1067.6,
-      "50.0%": 940.39,
+      "50.0%": 940.4,
       "61.8%": 813.19,
       "78.6%": 632.08,
       "100.0%": 401.38
     },
     "fibMatchLevel": "50.0%",
-    "fibMatchPrice": 940.39,
+    "fibMatchPrice": 940.4,
     "fibMatchDistancePct": 3.6,
     "trendlineSlope": 6.265306,
     "anchor1Date": "2022-03",
@@ -3634,7 +3634,7 @@
     },
     "fibonacciLevels": {
       "23.6%": 3729.08,
-      "38.2%": 3067.55,
+      "38.2%": 3067.54,
       "50.0%": 2532.88,
       "61.8%": 1998.21,
       "78.6%": 1236.99,
@@ -3918,8 +3918,8 @@
     "currentPrice": 1660.0,
     "ema50": null,
     "ema200": null,
-    "triggerPrice": 1688.56,
-    "distanceRemaining": 1.69,
+    "triggerPrice": 1690.0,
+    "distanceRemaining": 1.78,
     "signalStatus": "WATCHLIST",
     "notificationTrigger": false,
     "confluenceScore": 8,
@@ -3932,9 +3932,9 @@
     "positionSizing": {
       "allocatedAmount": 50000.0,
       "sharesToBuy": 29,
-      "entryPrice": 1688.56,
-      "strictStopLoss": 1553.48,
-      "pivotTargetExit": 2076.93
+      "entryPrice": 1690.0,
+      "strictStopLoss": 1554.8,
+      "pivotTargetExit": 2078.7
     },
     "fibonacciLevels": {
       "23.6%": 3003.74,
@@ -3947,8 +3947,8 @@
     "fibMatchLevel": "61.8%",
     "fibMatchPrice": 1604.17,
     "fibMatchDistancePct": 3.48,
-    "trendlineSlope": 28.1865,
-    "anchor1Date": "2023-06",
+    "trendlineSlope": 28.9092,
+    "anchor1Date": "2023-07",
     "anchor2Date": "2026-10"
   },
   {
