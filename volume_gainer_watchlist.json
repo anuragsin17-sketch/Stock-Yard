@@ -1,9 +1,9 @@
 {
   "last_scan_run": {
-    "timestamp": "2026-12-18 10:13 IST",
-    "date": "2026-12-17",
-    "new_stocks": 0,
-    "total": 268
+    "timestamp": "2026-12-18 16:25 IST",
+    "date": "2026-12-18",
+    "new_stocks": 6,
+    "total": 274
   },
   "stocks": [
     {
@@ -6371,6 +6371,108 @@
       "in_entry_zone": false,
       "ltp_updated_at": "2026-12-18T16:15:42.954044",
       "in_place_order_zone": false
+    },
+    {
+      "ticker": "ATOMBERG",
+      "company": "ATOMBERG",
+      "added_date": "2026-12-18",
+      "gain_pct": 40.21,
+      "close_price": 178.07,
+      "prev_close": 127.0,
+      "prev_day_low": 162.68,
+      "alert_threshold": 170.81,
+      "sl_price": 156.17,
+      "target_price": 187.08,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 189.3,
+      "week_52_low": 166.0
+    },
+    {
+      "ticker": "DHRUV",
+      "company": "DHRUV",
+      "added_date": "2026-12-18",
+      "gain_pct": 19.98,
+      "close_price": 21.74,
+      "prev_close": 18.12,
+      "prev_day_low": 17.44,
+      "alert_threshold": 18.31,
+      "sl_price": 16.74,
+      "target_price": 20.06,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 56.99,
+      "week_52_low": 16.4
+    },
+    {
+      "ticker": "CCCL",
+      "company": "CCCL",
+      "added_date": "2026-12-18",
+      "gain_pct": 19.93,
+      "close_price": 10.53,
+      "prev_close": 8.78,
+      "prev_day_low": 10.23,
+      "alert_threshold": 10.74,
+      "sl_price": 9.82,
+      "target_price": 11.76,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 20.6,
+      "week_52_low": 8.7
+    },
+    {
+      "ticker": "KRSNAA",
+      "company": "KRSNAA",
+      "added_date": "2026-12-18",
+      "gain_pct": 15.39,
+      "close_price": 584.85,
+      "prev_close": 506.85,
+      "prev_day_low": 494.8,
+      "alert_threshold": 519.54,
+      "sl_price": 475.01,
+      "target_price": 569.02,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 775.0,
+      "week_52_low": 463.1
+    },
+    {
+      "ticker": "BLUECOAST",
+      "company": "BLUECOAST",
+      "added_date": "2026-12-18",
+      "gain_pct": 13.81,
+      "close_price": 23.41,
+      "prev_close": 20.57,
+      "prev_day_low": 20.1,
+      "alert_threshold": 21.11,
+      "sl_price": 19.3,
+      "target_price": 23.11,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 37.76,
+      "week_52_low": 18.57
+    },
+    {
+      "ticker": "PRISMOYO",
+      "company": "PRISMOYO",
+      "added_date": "2026-12-18",
+      "gain_pct": 12.92,
+      "close_price": 14.68,
+      "prev_close": 13.0,
+      "prev_day_low": 13.23,
+      "alert_threshold": 13.89,
+      "sl_price": 12.7,
+      "target_price": 15.21,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 16.2,
+      "week_52_low": 13.5
     }
   ]
 }
