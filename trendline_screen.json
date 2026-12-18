@@ -33,7 +33,7 @@
     "fibMatchLevel": null,
     "fibMatchPrice": null,
     "fibMatchDistancePct": null,
-    "trendlineSlope": 156.602,
+    "trendlineSlope": 156.6019,
     "anchor1Date": "2025-04",
     "anchor2Date": "2026-10"
   },
@@ -1182,7 +1182,7 @@
     "currentPrice": 2536.7,
     "ema50": null,
     "ema200": null,
-    "triggerPrice": 2468.45,
+    "triggerPrice": 2468.44,
     "distanceRemaining": 1.79,
     "signalStatus": "WATCHLIST",
     "notificationTrigger": false,
@@ -1196,9 +1196,9 @@
     "positionSizing": {
       "allocatedAmount": 50000.0,
       "sharesToBuy": 20,
-      "entryPrice": 2468.45,
-      "strictStopLoss": 2270.97,
-      "pivotTargetExit": 3036.19
+      "entryPrice": 2468.44,
+      "strictStopLoss": 2270.96,
+      "pivotTargetExit": 3036.18
     },
     "fibonacciLevels": {
       "23.6%": 2963.17,
@@ -1254,11 +1254,49 @@
     "anchor2Date": "2026-04"
   },
   {
+    "ticker": "MARUTI",
+    "currentPrice": 13576.0,
+    "ema50": null,
+    "ema200": null,
+    "triggerPrice": 13024.69,
+    "distanceRemaining": 1.89,
+    "signalStatus": "WATCHLIST",
+    "notificationTrigger": false,
+    "confluenceScore": 10,
+    "patternZone": "Trendline touch only",
+    "wickTouches": 33,
+    "timeframe": "monthly",
+    "signalType": "TRENDLINE",
+    "week52High": 17197.29,
+    "week52Low": 10985.0,
+    "positionSizing": {
+      "allocatedAmount": 50000.0,
+      "sharesToBuy": 3,
+      "entryPrice": 13024.69,
+      "strictStopLoss": 11982.71,
+      "pivotTargetExit": 16020.37
+    },
+    "fibonacciLevels": {
+      "23.6%": 14026.76,
+      "38.2%": 12065.32,
+      "50.0%": 10480.06,
+      "61.8%": 8894.79,
+      "78.6%": 6637.8,
+      "100.0%": 3762.83
+    },
+    "fibMatchLevel": null,
+    "fibMatchPrice": null,
+    "fibMatchDistancePct": null,
+    "trendlineSlope": 105.0013,
+    "anchor1Date": "2024-12",
+    "anchor2Date": "2026-03"
+  },
+  {
     "ticker": "MRF",
     "currentPrice": 131825.0,
     "ema50": null,
     "ema200": null,
-    "triggerPrice": 129925.01,
+    "triggerPrice": 129925.0,
     "distanceRemaining": 1.94,
     "signalStatus": "WATCHLIST",
     "notificationTrigger": false,
@@ -1272,9 +1310,9 @@
     "positionSizing": {
       "allocatedAmount": 50000.0,
       "sharesToBuy": 1,
-      "entryPrice": 129925.01,
-      "strictStopLoss": 119531.01,
-      "pivotTargetExit": 159807.76
+      "entryPrice": 129925.0,
+      "strictStopLoss": 119531.0,
+      "pivotTargetExit": 159807.75
     },
     "fibonacciLevels": {
       "23.6%": 137474.85,
@@ -1282,12 +1320,12 @@
       "50.0%": 108580.5,
       "61.8%": 95665.6,
       "78.6%": 77278.28,
-      "100.0%": 53856.34
+      "100.0%": 53856.35
     },
     "fibMatchLevel": null,
     "fibMatchPrice": null,
     "fibMatchDistancePct": null,
-    "trendlineSlope": 1162.9177,
+    "trendlineSlope": 1162.9176,
     "anchor1Date": "2022-02",
     "anchor2Date": "2026-05"
   },
@@ -1518,44 +1556,6 @@
     "trendlineSlope": 123.3003,
     "anchor1Date": "2020-10",
     "anchor2Date": "2024-06"
-  },
-  {
-    "ticker": "MARUTI",
-    "currentPrice": 13576.0,
-    "ema50": null,
-    "ema200": null,
-    "triggerPrice": 13024.69,
-    "distanceRemaining": 2.31,
-    "signalStatus": "WATCHLIST",
-    "notificationTrigger": false,
-    "confluenceScore": 10,
-    "patternZone": "Trendline touch only",
-    "wickTouches": 33,
-    "timeframe": "monthly",
-    "signalType": "TRENDLINE",
-    "week52High": 17197.29,
-    "week52Low": 10985.0,
-    "positionSizing": {
-      "allocatedAmount": 50000.0,
-      "sharesToBuy": 3,
-      "entryPrice": 13024.69,
-      "strictStopLoss": 11982.71,
-      "pivotTargetExit": 16020.37
-    },
-    "fibonacciLevels": {
-      "23.6%": 14026.75,
-      "38.2%": 12065.32,
-      "50.0%": 10480.06,
-      "61.8%": 8894.79,
-      "78.6%": 6637.8,
-      "100.0%": 3762.83
-    },
-    "fibMatchLevel": null,
-    "fibMatchPrice": null,
-    "fibMatchDistancePct": null,
-    "trendlineSlope": 105.0013,
-    "anchor1Date": "2024-12",
-    "anchor2Date": "2026-03"
   },
   {
     "ticker": "ASHOKLEY",
@@ -2912,7 +2912,7 @@
     },
     "fibonacciLevels": {
       "23.6%": 3303.68,
-      "38.2%": 3146.25,
+      "38.2%": 3146.26,
       "50.0%": 3019.02,
       "61.8%": 2891.78,
       "78.6%": 2710.63,
@@ -3444,7 +3444,7 @@
     },
     "fibonacciLevels": {
       "23.6%": 42668.39,
-      "38.2%": 37383.06,
+      "38.2%": 37383.07,
       "50.0%": 33111.36,
       "61.8%": 28839.66,
       "78.6%": 22757.91,
@@ -3532,44 +3532,6 @@
     "trendlineSlope": 19.8181,
     "anchor1Date": "2021-05",
     "anchor2Date": "2026-11"
-  },
-  {
-    "ticker": "SHREECEM",
-    "currentPrice": 23410.0,
-    "ema50": null,
-    "ema200": null,
-    "triggerPrice": 23135.57,
-    "distanceRemaining": 0.33,
-    "signalStatus": "CRITICAL_TOUCH",
-    "notificationTrigger": true,
-    "confluenceScore": 8,
-    "patternZone": "Confluence: Trendline + Fib 50.0% \u2713\u2713",
-    "wickTouches": 12,
-    "timeframe": "monthly",
-    "signalType": "CONFLUENCE",
-    "week52High": 28017.17,
-    "week52Low": 21355.0,
-    "positionSizing": {
-      "allocatedAmount": 50000.0,
-      "sharesToBuy": 2,
-      "entryPrice": 23135.57,
-      "strictStopLoss": 21284.72,
-      "pivotTargetExit": 28456.75
-    },
-    "fibonacciLevels": {
-      "23.6%": 28241.82,
-      "38.2%": 25722.47,
-      "50.0%": 23686.29,
-      "61.8%": 21650.1,
-      "78.6%": 18751.13,
-      "100.0%": 15058.39
-    },
-    "fibMatchLevel": "50.0%",
-    "fibMatchPrice": 24007.86,
-    "fibMatchDistancePct": 2.49,
-    "trendlineSlope": 71.5588,
-    "anchor1Date": "2020-09",
-    "anchor2Date": "2026-03"
   },
   {
     "ticker": "HYUNDAI",
@@ -3762,6 +3724,44 @@
     "anchor2Date": "2024-12"
   },
   {
+    "ticker": "SHREECEM",
+    "currentPrice": 23410.0,
+    "ema50": null,
+    "ema200": null,
+    "triggerPrice": 23135.57,
+    "distanceRemaining": 1.23,
+    "signalStatus": "WATCHLIST",
+    "notificationTrigger": false,
+    "confluenceScore": 8,
+    "patternZone": "Confluence: Trendline + Fib 50.0% \u2713\u2713",
+    "wickTouches": 12,
+    "timeframe": "monthly",
+    "signalType": "CONFLUENCE",
+    "week52High": 28017.17,
+    "week52Low": 21355.0,
+    "positionSizing": {
+      "allocatedAmount": 50000.0,
+      "sharesToBuy": 2,
+      "entryPrice": 23135.57,
+      "strictStopLoss": 21284.72,
+      "pivotTargetExit": 28456.75
+    },
+    "fibonacciLevels": {
+      "23.6%": 28241.82,
+      "38.2%": 25722.48,
+      "50.0%": 23686.29,
+      "61.8%": 21650.11,
+      "78.6%": 18751.13,
+      "100.0%": 15058.39
+    },
+    "fibMatchLevel": "50.0%",
+    "fibMatchPrice": 24007.86,
+    "fibMatchDistancePct": 2.49,
+    "trendlineSlope": 71.5589,
+    "anchor1Date": "2020-09",
+    "anchor2Date": "2026-03"
+  },
+  {
     "ticker": "VOLTAS",
     "currentPrice": 1201.0,
     "ema50": null,
@@ -3838,44 +3838,6 @@
     "anchor2Date": "2024-03"
   },
   {
-    "ticker": "GODFRYPHLP",
-    "currentPrice": 1656.0,
-    "ema50": null,
-    "ema200": null,
-    "triggerPrice": 1688.56,
-    "distanceRemaining": 2.48,
-    "signalStatus": "WATCHLIST",
-    "notificationTrigger": false,
-    "confluenceScore": 8,
-    "patternZone": "Confluence: Trendline + Fib 61.8% \u2713\u2713",
-    "wickTouches": 8,
-    "timeframe": "monthly",
-    "signalType": "CONFLUENCE",
-    "week52High": 2699.09,
-    "week52Low": 1632.18,
-    "positionSizing": {
-      "allocatedAmount": 50000.0,
-      "sharesToBuy": 29,
-      "entryPrice": 1688.56,
-      "strictStopLoss": 1553.48,
-      "pivotTargetExit": 2076.93
-    },
-    "fibonacciLevels": {
-      "23.6%": 3003.74,
-      "38.2%": 2482.04,
-      "50.0%": 2060.39,
-      "61.8%": 1638.75,
-      "78.6%": 1038.44,
-      "100.0%": 273.75
-    },
-    "fibMatchLevel": "61.8%",
-    "fibMatchPrice": 1604.17,
-    "fibMatchDistancePct": 3.23,
-    "trendlineSlope": 28.1865,
-    "anchor1Date": "2023-06",
-    "anchor2Date": "2026-10"
-  },
-  {
     "ticker": "JIOFIN",
     "currentPrice": 210.12,
     "ema50": null,
@@ -3911,6 +3873,44 @@
     "fibMatchDistancePct": 4.01,
     "trendlineSlope": 0.2438,
     "anchor1Date": "2025-03",
+    "anchor2Date": "2026-10"
+  },
+  {
+    "ticker": "GODFRYPHLP",
+    "currentPrice": 1656.0,
+    "ema50": null,
+    "ema200": null,
+    "triggerPrice": 1690.0,
+    "distanceRemaining": 2.9,
+    "signalStatus": "WATCHLIST",
+    "notificationTrigger": false,
+    "confluenceScore": 8,
+    "patternZone": "Confluence: Trendline + Fib 61.8% \u2713\u2713",
+    "wickTouches": 8,
+    "timeframe": "monthly",
+    "signalType": "CONFLUENCE",
+    "week52High": 2699.09,
+    "week52Low": 1632.18,
+    "positionSizing": {
+      "allocatedAmount": 50000.0,
+      "sharesToBuy": 29,
+      "entryPrice": 1690.0,
+      "strictStopLoss": 1554.8,
+      "pivotTargetExit": 2078.7
+    },
+    "fibonacciLevels": {
+      "23.6%": 3003.74,
+      "38.2%": 2482.04,
+      "50.0%": 2060.39,
+      "61.8%": 1638.75,
+      "78.6%": 1038.44,
+      "100.0%": 273.75
+    },
+    "fibMatchLevel": "61.8%",
+    "fibMatchPrice": 1604.17,
+    "fibMatchDistancePct": 3.23,
+    "trendlineSlope": 28.9092,
+    "anchor1Date": "2023-07",
     "anchor2Date": "2026-10"
   },
   {
