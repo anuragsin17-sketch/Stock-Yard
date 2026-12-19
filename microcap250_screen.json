@@ -874,6 +874,44 @@
     "anchor2Date": "2026-03"
   },
   {
+    "ticker": "PRAJIND",
+    "currentPrice": 231.9,
+    "ema50": null,
+    "ema200": null,
+    "triggerPrice": 226.25,
+    "distanceRemaining": 1.79,
+    "signalStatus": "WATCHLIST",
+    "notificationTrigger": false,
+    "confluenceScore": 10,
+    "patternZone": "Trendline touch only",
+    "wickTouches": 7,
+    "timeframe": "monthly",
+    "signalType": "TRENDLINE",
+    "week52High": 422.8,
+    "week52Low": 224.01,
+    "positionSizing": {
+      "allocatedAmount": 50000.0,
+      "sharesToBuy": 220,
+      "entryPrice": 226.25,
+      "strictStopLoss": 208.15,
+      "pivotTargetExit": 278.29
+    },
+    "fibonacciLevels": {
+      "23.6%": 664.14,
+      "38.2%": 546.67,
+      "50.0%": 451.73,
+      "61.8%": 356.79,
+      "78.6%": 221.62,
+      "100.0%": 49.44
+    },
+    "fibMatchLevel": null,
+    "fibMatchPrice": null,
+    "fibMatchDistancePct": null,
+    "trendlineSlope": 2.238,
+    "anchor1Date": "2020-05",
+    "anchor2Date": "2026-11"
+  },
+  {
     "ticker": "KRN",
     "currentPrice": 1115.0,
     "ema50": null,
@@ -1477,7 +1515,7 @@
     "fibMatchLevel": null,
     "fibMatchPrice": null,
     "fibMatchDistancePct": null,
-    "trendlineSlope": 166.0962,
+    "trendlineSlope": 166.0961,
     "anchor1Date": "2025-03",
     "anchor2Date": "2026-04"
   },
@@ -1591,7 +1629,7 @@
     "fibMatchLevel": null,
     "fibMatchPrice": null,
     "fibMatchDistancePct": null,
-    "trendlineSlope": 4.838,
+    "trendlineSlope": 4.8379,
     "anchor1Date": "2021-04",
     "anchor2Date": "2026-11"
   },
