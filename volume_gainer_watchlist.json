@@ -1,9 +1,9 @@
 {
   "last_scan_run": {
-    "timestamp": "2026-12-21 10:25 IST",
-    "date": "2026-12-18",
-    "new_stocks": 0,
-    "total": 264
+    "timestamp": "2026-12-21 19:53 IST",
+    "date": "2026-12-21",
+    "new_stocks": 5,
+    "total": 269
   },
   "stocks": [
     {
@@ -6263,6 +6263,91 @@
       "in_entry_zone": false,
       "ltp_updated_at": "2026-12-21T19:49:54.612080",
       "in_place_order_zone": false
+    },
+    {
+      "ticker": "DEEP",
+      "company": "DEEP",
+      "added_date": "2026-12-21",
+      "gain_pct": 20.0,
+      "close_price": 43.44,
+      "prev_close": 36.2,
+      "prev_day_low": 36.84,
+      "alert_threshold": 38.68,
+      "sl_price": 35.37,
+      "target_price": 42.37,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 49.17,
+      "week_52_low": 34.2
+    },
+    {
+      "ticker": "JSWHL",
+      "company": "JSWHL",
+      "added_date": "2026-12-21",
+      "gain_pct": 19.65,
+      "close_price": 12622.0,
+      "prev_close": 10549.0,
+      "prev_day_low": 10300.78,
+      "alert_threshold": 10815.82,
+      "sl_price": 9888.75,
+      "target_price": 11845.9,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 21200.0,
+      "week_52_low": 10237.0
+    },
+    {
+      "ticker": "BELRISE",
+      "company": "BELRISE",
+      "added_date": "2026-12-21",
+      "gain_pct": 15.46,
+      "close_price": 279.67,
+      "prev_close": 242.23,
+      "prev_day_low": 245.0,
+      "alert_threshold": 257.25,
+      "sl_price": 235.2,
+      "target_price": 281.75,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 283.4,
+      "week_52_low": 155.25
+    },
+    {
+      "ticker": "WCIL",
+      "company": "WCIL",
+      "added_date": "2026-12-21",
+      "gain_pct": 15.16,
+      "close_price": 89.73,
+      "prev_close": 77.92,
+      "prev_day_low": 74.48,
+      "alert_threshold": 78.2,
+      "sl_price": 71.5,
+      "target_price": 85.65,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 125.13,
+      "week_52_low": 73.01
+    },
+    {
+      "ticker": "SUNSHIEL",
+      "company": "SUNSHIEL",
+      "added_date": "2026-12-21",
+      "gain_pct": 12.47,
+      "close_price": 1064.25,
+      "prev_close": 946.25,
+      "prev_day_low": 931.98,
+      "alert_threshold": 978.58,
+      "sl_price": 894.7,
+      "target_price": 1071.78,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 1284.8,
+      "week_52_low": 890.0
     }
   ]
 }
