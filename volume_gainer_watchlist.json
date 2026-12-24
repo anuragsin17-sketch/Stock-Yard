@@ -1,9 +1,9 @@
 {
   "last_scan_run": {
-    "timestamp": "2026-12-24 10:11 IST",
-    "date": "2026-12-23",
-    "new_stocks": 0,
-    "total": 275
+    "timestamp": "2026-12-24 17:23 IST",
+    "date": "2026-12-24",
+    "new_stocks": 6,
+    "total": 281
   },
   "stocks": [
     {
@@ -6615,6 +6615,108 @@
       "in_entry_zone": false,
       "ltp_updated_at": "2026-12-24T17:16:59.813785",
       "in_place_order_zone": false
+    },
+    {
+      "ticker": "SUPREME",
+      "company": "SUPREME",
+      "added_date": "2026-12-24",
+      "gain_pct": 19.98,
+      "close_price": 32.91,
+      "prev_close": 27.43,
+      "prev_day_low": 26.27,
+      "alert_threshold": 27.58,
+      "sl_price": 25.22,
+      "target_price": 30.21,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 78.92,
+      "week_52_low": 25.1
+    },
+    {
+      "ticker": "APPLCONTNR",
+      "company": "APPLCONTNR",
+      "added_date": "2026-12-24",
+      "gain_pct": 18.93,
+      "close_price": 974.0,
+      "prev_close": 819.0,
+      "prev_day_low": 819.92,
+      "alert_threshold": 860.92,
+      "sl_price": 787.12,
+      "target_price": 942.91,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 1008.0,
+      "week_52_low": 836.65
+    },
+    {
+      "ticker": "CARLINDIA",
+      "company": "CARLINDIA",
+      "added_date": "2026-12-24",
+      "gain_pct": 18.54,
+      "close_price": 503.8,
+      "prev_close": 425.0,
+      "prev_day_low": 485.15,
+      "alert_threshold": 509.41,
+      "sl_price": 465.74,
+      "target_price": 557.92,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 526.0,
+      "week_52_low": 495.05
+    },
+    {
+      "ticker": "JUBLINGREA",
+      "company": "JUBLINGREA",
+      "added_date": "2026-12-24",
+      "gain_pct": 14.89,
+      "close_price": 662.4,
+      "prev_close": 576.55,
+      "prev_day_low": 608.48,
+      "alert_threshold": 638.9,
+      "sl_price": 584.14,
+      "target_price": 699.75,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 795.0,
+      "week_52_low": 537.3
+    },
+    {
+      "ticker": "BAJAJST",
+      "company": "BAJAJST",
+      "added_date": "2026-12-24",
+      "gain_pct": 12.82,
+      "close_price": 281.2,
+      "prev_close": 249.25,
+      "prev_day_low": 238.14,
+      "alert_threshold": 250.05,
+      "sl_price": 228.61,
+      "target_price": 273.86,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 378.0,
+      "week_52_low": 243.0
+    },
+    {
+      "ticker": "INDOCO",
+      "company": "INDOCO",
+      "added_date": "2026-12-24",
+      "gain_pct": 12.66,
+      "close_price": 250.39,
+      "prev_close": 222.26,
+      "prev_day_low": 217.56,
+      "alert_threshold": 228.44,
+      "sl_price": 208.86,
+      "target_price": 250.19,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 287.8,
+      "week_52_low": 162.19
     }
   ]
 }
