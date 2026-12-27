@@ -71,13 +71,13 @@
     "fibMatchLevel": null,
     "fibMatchPrice": null,
     "fibMatchDistancePct": null,
-    "trendlineSlope": 156.602,
+    "trendlineSlope": 156.6019,
     "anchor1Date": "2025-04",
     "anchor2Date": "2026-10"
   },
   {
     "ticker": "JSL",
-    "currentPrice": 699.95,
+    "currentPrice": 699.25,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 676.56,
@@ -305,7 +305,7 @@
   },
   {
     "ticker": "HUDCO",
-    "currentPrice": 146.54,
+    "currentPrice": 146.52,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 145.56,
@@ -343,7 +343,7 @@
   },
   {
     "ticker": "GICRE",
-    "currentPrice": 319.5,
+    "currentPrice": 318.55,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 316.27,
@@ -495,7 +495,7 @@
   },
   {
     "ticker": "BAJAJHFL",
-    "currentPrice": 78.02,
+    "currentPrice": 78.06,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 76.96,
@@ -571,7 +571,7 @@
   },
   {
     "ticker": "EXIDEIND",
-    "currentPrice": 409.75,
+    "currentPrice": 408.75,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 363.75,
@@ -685,7 +685,7 @@
   },
   {
     "ticker": "ABBOTINDIA",
-    "currentPrice": 26900.0,
+    "currentPrice": 26970.0,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 26107.0,
@@ -799,7 +799,7 @@
   },
   {
     "ticker": "AIIL",
-    "currentPrice": 496.9,
+    "currentPrice": 501.7,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 497.71,
@@ -875,7 +875,7 @@
   },
   {
     "ticker": "BAJAJHLDNG",
-    "currentPrice": 11376.0,
+    "currentPrice": 11375.0,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 11124.43,
@@ -935,7 +935,7 @@
       "pivotTargetExit": 16020.37
     },
     "fibonacciLevels": {
-      "23.6%": 14026.76,
+      "23.6%": 14026.75,
       "38.2%": 12065.32,
       "50.0%": 10480.06,
       "61.8%": 8894.79,
@@ -1407,10 +1407,10 @@
   },
   {
     "ticker": "MRF",
-    "currentPrice": 130485.0,
+    "currentPrice": 130420.0,
     "ema50": null,
     "ema200": null,
-    "triggerPrice": 129925.01,
+    "triggerPrice": 129925.0,
     "distanceRemaining": 1.94,
     "signalStatus": "WATCHLIST",
     "notificationTrigger": false,
@@ -1419,27 +1419,27 @@
     "wickTouches": 18,
     "timeframe": "monthly",
     "signalType": "TRENDLINE",
-    "week52High": 152841.59,
+    "week52High": 152841.61,
     "week52Low": 115187.3,
     "positionSizing": {
       "allocatedAmount": 50000.0,
       "sharesToBuy": 1,
-      "entryPrice": 129925.01,
-      "strictStopLoss": 119531.01,
-      "pivotTargetExit": 159807.76
+      "entryPrice": 129925.0,
+      "strictStopLoss": 119531.0,
+      "pivotTargetExit": 159807.75
     },
     "fibonacciLevels": {
       "23.6%": 137474.85,
-      "38.2%": 121495.4,
-      "50.0%": 108580.5,
+      "38.2%": 121495.39,
+      "50.0%": 108580.49,
       "61.8%": 95665.59,
-      "78.6%": 77278.28,
-      "100.0%": 53856.34
+      "78.6%": 77278.27,
+      "100.0%": 53856.33
     },
     "fibMatchLevel": null,
     "fibMatchPrice": null,
     "fibMatchDistancePct": null,
-    "trendlineSlope": 1162.9178,
+    "trendlineSlope": 1162.9174,
     "anchor1Date": "2022-02",
     "anchor2Date": "2026-05"
   },
@@ -1559,7 +1559,7 @@
   },
   {
     "ticker": "JKCEMENT",
-    "currentPrice": 4989.5,
+    "currentPrice": 4988.0,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 4990.79,
@@ -1825,7 +1825,7 @@
   },
   {
     "ticker": "TATACOMM",
-    "currentPrice": 1715.2,
+    "currentPrice": 1722.0,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 1635.4,
@@ -2091,7 +2091,7 @@
   },
   {
     "ticker": "ENDURANCE",
-    "currentPrice": 2856.7,
+    "currentPrice": 2875.0,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 2424.73,
@@ -2129,7 +2129,7 @@
   },
   {
     "ticker": "SUNDARMFIN",
-    "currentPrice": 4050.4,
+    "currentPrice": 4044.0,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 3903.56,
@@ -2357,7 +2357,7 @@
   },
   {
     "ticker": "TATAINVEST",
-    "currentPrice": 577.2,
+    "currentPrice": 576.4,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 557.34,
@@ -2433,7 +2433,7 @@
   },
   {
     "ticker": "JSWINFRA",
-    "currentPrice": 322.8,
+    "currentPrice": 322.5,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 325.76,
@@ -2471,7 +2471,7 @@
   },
   {
     "ticker": "LLOYDSME",
-    "currentPrice": 1562.8,
+    "currentPrice": 1564.8,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 1531.76,
@@ -2623,7 +2623,7 @@
   },
   {
     "ticker": "AJANTPHARM",
-    "currentPrice": 3312.8,
+    "currentPrice": 3311.4,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 3340.94,
@@ -2775,7 +2775,7 @@
   },
   {
     "ticker": "APOLLOTYRE",
-    "currentPrice": 440.5,
+    "currentPrice": 440.0,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 392.35,
@@ -2813,7 +2813,7 @@
   },
   {
     "ticker": "GLAXO",
-    "currentPrice": 2749.3,
+    "currentPrice": 2737.1,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 2596.98,
@@ -2965,16 +2965,16 @@
   },
   {
     "ticker": "AIAENG",
-    "currentPrice": 3117.5,
+    "currentPrice": 3114.3,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 3117.92,
-    "distanceRemaining": 0.01,
+    "distanceRemaining": 0.12,
     "signalStatus": "WATCHLIST",
     "notificationTrigger": false,
     "confluenceScore": 9,
     "patternZone": "Fib 50.0% support",
-    "wickTouches": 6,
+    "wickTouches": null,
     "timeframe": "monthly",
     "signalType": "FIBONACCI",
     "week52High": null,
@@ -2996,45 +2996,7 @@
     },
     "fibMatchLevel": "50.0%",
     "fibMatchPrice": 3117.92,
-    "fibMatchDistancePct": 0.01,
-    "trendlineSlope": 37.034373,
-    "anchor1Date": "2022-03",
-    "anchor2Date": "2026-03"
-  },
-  {
-    "ticker": "ESCORTS",
-    "currentPrice": 2409.3,
-    "ema50": null,
-    "ema200": null,
-    "triggerPrice": 2406.75,
-    "distanceRemaining": 0.11,
-    "signalStatus": "WATCHLIST",
-    "notificationTrigger": false,
-    "confluenceScore": 9,
-    "patternZone": "Fib 50.0% support",
-    "wickTouches": null,
-    "timeframe": "monthly",
-    "signalType": "FIBONACCI",
-    "week52High": null,
-    "week52Low": null,
-    "positionSizing": {
-      "allocatedAmount": 50000.0,
-      "sharesToBuy": 20,
-      "entryPrice": 2406.75,
-      "strictStopLoss": 2214.21,
-      "pivotTargetExit": 2960.3
-    },
-    "fibonacciLevels": {
-      "23.6%": 3412.22,
-      "38.2%": 2856.16,
-      "50.0%": 2406.75,
-      "61.8%": 1957.33,
-      "78.6%": 1317.49,
-      "100.0%": 502.45
-    },
-    "fibMatchLevel": "50.0%",
-    "fibMatchPrice": 2406.75,
-    "fibMatchDistancePct": 0.11,
+    "fibMatchDistancePct": 0.12,
     "trendlineSlope": null,
     "anchor1Date": null,
     "anchor2Date": null
@@ -3078,12 +3040,12 @@
     "anchor2Date": null
   },
   {
-    "ticker": "TMCV",
-    "currentPrice": 401.1,
+    "ticker": "ESCORTS",
+    "currentPrice": 2414.9,
     "ema50": null,
     "ema200": null,
-    "triggerPrice": 403.1,
-    "distanceRemaining": 0.5,
+    "triggerPrice": 2406.75,
+    "distanceRemaining": 0.34,
     "signalStatus": "WATCHLIST",
     "notificationTrigger": false,
     "confluenceScore": 9,
@@ -3095,22 +3057,22 @@
     "week52Low": null,
     "positionSizing": {
       "allocatedAmount": 50000.0,
-      "sharesToBuy": 124,
-      "entryPrice": 403.1,
-      "strictStopLoss": 370.85,
-      "pivotTargetExit": 495.81
+      "sharesToBuy": 20,
+      "entryPrice": 2406.75,
+      "strictStopLoss": 2214.21,
+      "pivotTargetExit": 2960.3
     },
     "fibonacciLevels": {
-      "23.6%": 456.02,
-      "38.2%": 426.75,
-      "50.0%": 403.1,
-      "61.8%": 379.45,
-      "78.6%": 345.77,
-      "100.0%": 302.88
+      "23.6%": 3412.22,
+      "38.2%": 2856.16,
+      "50.0%": 2406.75,
+      "61.8%": 1957.33,
+      "78.6%": 1317.49,
+      "100.0%": 502.45
     },
     "fibMatchLevel": "50.0%",
-    "fibMatchPrice": 403.1,
-    "fibMatchDistancePct": 0.5,
+    "fibMatchPrice": 2406.75,
+    "fibMatchDistancePct": 0.34,
     "trendlineSlope": null,
     "anchor1Date": null,
     "anchor2Date": null
@@ -3126,7 +3088,7 @@
     "notificationTrigger": false,
     "confluenceScore": 9,
     "patternZone": "Fib 100.0% support",
-    "wickTouches": 6,
+    "wickTouches": null,
     "timeframe": "monthly",
     "signalType": "FIBONACCI",
     "week52High": null,
@@ -3149,9 +3111,9 @@
     "fibMatchLevel": "100.0%",
     "fibMatchPrice": 202.01,
     "fibMatchDistancePct": 0.54,
-    "trendlineSlope": 2.054167,
-    "anchor1Date": "2025-03",
-    "anchor2Date": "2026-03"
+    "trendlineSlope": null,
+    "anchor1Date": null,
+    "anchor2Date": null
   },
   {
     "ticker": "TIINDIA",
@@ -3192,16 +3154,16 @@
     "anchor2Date": null
   },
   {
-    "ticker": "ITCHOTELS",
-    "currentPrice": 195.81,
+    "ticker": "TMCV",
+    "currentPrice": 400.35,
     "ema50": null,
     "ema200": null,
-    "triggerPrice": 194.52,
-    "distanceRemaining": 0.67,
+    "triggerPrice": 403.1,
+    "distanceRemaining": 0.68,
     "signalStatus": "WATCHLIST",
     "notificationTrigger": false,
     "confluenceScore": 9,
-    "patternZone": "Fib 61.8% support",
+    "patternZone": "Fib 50.0% support",
     "wickTouches": null,
     "timeframe": "monthly",
     "signalType": "FIBONACCI",
@@ -3209,33 +3171,33 @@
     "week52Low": null,
     "positionSizing": {
       "allocatedAmount": 50000.0,
-      "sharesToBuy": 257,
-      "entryPrice": 194.52,
-      "strictStopLoss": 178.96,
-      "pivotTargetExit": 239.26
+      "sharesToBuy": 124,
+      "entryPrice": 403.1,
+      "strictStopLoss": 370.85,
+      "pivotTargetExit": 495.81
     },
     "fibonacciLevels": {
-      "23.6%": 234.94,
-      "38.2%": 219.49,
-      "50.0%": 207.0,
-      "61.8%": 194.52,
-      "78.6%": 176.74,
-      "100.0%": 154.09
+      "23.6%": 456.02,
+      "38.2%": 426.75,
+      "50.0%": 403.1,
+      "61.8%": 379.45,
+      "78.6%": 345.77,
+      "100.0%": 302.88
     },
-    "fibMatchLevel": "61.8%",
-    "fibMatchPrice": 194.52,
-    "fibMatchDistancePct": 0.67,
+    "fibMatchLevel": "50.0%",
+    "fibMatchPrice": 403.1,
+    "fibMatchDistancePct": 0.68,
     "trendlineSlope": null,
     "anchor1Date": null,
     "anchor2Date": null
   },
   {
     "ticker": "LGEINDIA",
-    "currentPrice": 1658.6,
+    "currentPrice": 1661.1,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 1672.95,
-    "distanceRemaining": 0.86,
+    "distanceRemaining": 0.71,
     "signalStatus": "WATCHLIST",
     "notificationTrigger": false,
     "confluenceScore": 9,
@@ -3262,7 +3224,7 @@
     },
     "fibMatchLevel": "50.0%",
     "fibMatchPrice": 1672.95,
-    "fibMatchDistancePct": 0.86,
+    "fibMatchDistancePct": 0.71,
     "trendlineSlope": null,
     "anchor1Date": null,
     "anchor2Date": null
@@ -3278,7 +3240,7 @@
     "notificationTrigger": false,
     "confluenceScore": 9,
     "patternZone": "Fib 61.8% support",
-    "wickTouches": 10,
+    "wickTouches": null,
     "timeframe": "monthly",
     "signalType": "FIBONACCI",
     "week52High": null,
@@ -3301,9 +3263,47 @@
     "fibMatchLevel": "61.8%",
     "fibMatchPrice": 2865.44,
     "fibMatchDistancePct": 0.92,
-    "trendlineSlope": 36.089286,
-    "anchor1Date": "2022-06",
-    "anchor2Date": "2025-12"
+    "trendlineSlope": null,
+    "anchor1Date": null,
+    "anchor2Date": null
+  },
+  {
+    "ticker": "ITCHOTELS",
+    "currentPrice": 196.32,
+    "ema50": null,
+    "ema200": null,
+    "triggerPrice": 194.52,
+    "distanceRemaining": 0.93,
+    "signalStatus": "WATCHLIST",
+    "notificationTrigger": false,
+    "confluenceScore": 9,
+    "patternZone": "Fib 61.8% support",
+    "wickTouches": null,
+    "timeframe": "monthly",
+    "signalType": "FIBONACCI",
+    "week52High": null,
+    "week52Low": null,
+    "positionSizing": {
+      "allocatedAmount": 50000.0,
+      "sharesToBuy": 257,
+      "entryPrice": 194.52,
+      "strictStopLoss": 178.96,
+      "pivotTargetExit": 239.26
+    },
+    "fibonacciLevels": {
+      "23.6%": 234.94,
+      "38.2%": 219.49,
+      "50.0%": 207.0,
+      "61.8%": 194.52,
+      "78.6%": 176.74,
+      "100.0%": 154.09
+    },
+    "fibMatchLevel": "61.8%",
+    "fibMatchPrice": 194.52,
+    "fibMatchDistancePct": 0.93,
+    "trendlineSlope": null,
+    "anchor1Date": null,
+    "anchor2Date": null
   },
   {
     "ticker": "IDEA",
@@ -3316,7 +3316,7 @@
     "notificationTrigger": false,
     "confluenceScore": 9,
     "patternZone": "Fib 50.0% support",
-    "wickTouches": 5,
+    "wickTouches": null,
     "timeframe": "monthly",
     "signalType": "FIBONACCI",
     "week52High": null,
@@ -3339,9 +3339,9 @@
     "fibMatchLevel": "50.0%",
     "fibMatchPrice": 10.94,
     "fibMatchDistancePct": 1.01,
-    "trendlineSlope": 0.032708,
-    "anchor1Date": "2021-08",
-    "anchor2Date": "2025-08"
+    "trendlineSlope": null,
+    "anchor1Date": null,
+    "anchor2Date": null
   },
   {
     "ticker": "ICICIPRULI",
@@ -3392,7 +3392,7 @@
     "notificationTrigger": false,
     "confluenceScore": 9,
     "patternZone": "Fib 61.8% support",
-    "wickTouches": 10,
+    "wickTouches": null,
     "timeframe": "monthly",
     "signalType": "FIBONACCI",
     "week52High": null,
@@ -3415,9 +3415,9 @@
     "fibMatchLevel": "61.8%",
     "fibMatchPrice": 1604.17,
     "fibMatchDistancePct": 1.11,
-    "trendlineSlope": 1.799999,
-    "anchor1Date": "2020-10",
-    "anchor2Date": "2022-02"
+    "trendlineSlope": null,
+    "anchor1Date": null,
+    "anchor2Date": null
   },
   {
     "ticker": "HDFCLIFE",
@@ -3430,7 +3430,7 @@
     "notificationTrigger": false,
     "confluenceScore": 9,
     "patternZone": "Fib 50.0% support",
-    "wickTouches": 5,
+    "wickTouches": null,
     "timeframe": "monthly",
     "signalType": "FIBONACCI",
     "week52High": null,
@@ -3453,9 +3453,9 @@
     "fibMatchLevel": "50.0%",
     "fibMatchPrice": 575.76,
     "fibMatchDistancePct": 1.28,
-    "trendlineSlope": 3.573334,
-    "anchor1Date": "2023-03",
-    "anchor2Date": "2024-06"
+    "trendlineSlope": null,
+    "anchor1Date": null,
+    "anchor2Date": null
   },
   {
     "ticker": "MAZDOCK",
@@ -3468,7 +3468,7 @@
     "notificationTrigger": false,
     "confluenceScore": 9,
     "patternZone": "Fib 50.0% support",
-    "wickTouches": 9,
+    "wickTouches": null,
     "timeframe": "monthly",
     "signalType": "FIBONACCI",
     "week52High": null,
@@ -3491,55 +3491,17 @@
     "fibMatchLevel": "50.0%",
     "fibMatchPrice": 1904.02,
     "fibMatchDistancePct": 1.61,
-    "trendlineSlope": 1.677499,
-    "anchor1Date": "2021-04",
-    "anchor2Date": "2022-02"
-  },
-  {
-    "ticker": "HONAUT",
-    "currentPrice": 27805.0,
-    "ema50": null,
-    "ema200": null,
-    "triggerPrice": 28322.66,
-    "distanceRemaining": 1.83,
-    "signalStatus": "WATCHLIST",
-    "notificationTrigger": false,
-    "confluenceScore": 9,
-    "patternZone": "Fib 78.6% support",
-    "wickTouches": null,
-    "timeframe": "monthly",
-    "signalType": "FIBONACCI",
-    "week52High": null,
-    "week52Low": null,
-    "positionSizing": {
-      "allocatedAmount": 50000.0,
-      "sharesToBuy": 1,
-      "entryPrice": 28322.66,
-      "strictStopLoss": 26056.85,
-      "pivotTargetExit": 34836.87
-    },
-    "fibonacciLevels": {
-      "23.6%": 50172.84,
-      "38.2%": 44372.61,
-      "50.0%": 39684.75,
-      "61.8%": 34996.9,
-      "78.6%": 28322.66,
-      "100.0%": 19820.96
-    },
-    "fibMatchLevel": "78.6%",
-    "fibMatchPrice": 28322.66,
-    "fibMatchDistancePct": 1.83,
     "trendlineSlope": null,
     "anchor1Date": null,
     "anchor2Date": null
   },
   {
     "ticker": "TATACAP",
-    "currentPrice": 337.0,
+    "currentPrice": 337.8,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 343.46,
-    "distanceRemaining": 1.88,
+    "distanceRemaining": 1.65,
     "signalStatus": "WATCHLIST",
     "notificationTrigger": false,
     "confluenceScore": 9,
@@ -3566,14 +3528,52 @@
     },
     "fibMatchLevel": "61.8%",
     "fibMatchPrice": 343.46,
-    "fibMatchDistancePct": 1.88,
+    "fibMatchDistancePct": 1.65,
+    "trendlineSlope": null,
+    "anchor1Date": null,
+    "anchor2Date": null
+  },
+  {
+    "ticker": "HONAUT",
+    "currentPrice": 27780.0,
+    "ema50": null,
+    "ema200": null,
+    "triggerPrice": 28322.66,
+    "distanceRemaining": 1.92,
+    "signalStatus": "WATCHLIST",
+    "notificationTrigger": false,
+    "confluenceScore": 9,
+    "patternZone": "Fib 78.6% support",
+    "wickTouches": null,
+    "timeframe": "monthly",
+    "signalType": "FIBONACCI",
+    "week52High": null,
+    "week52Low": null,
+    "positionSizing": {
+      "allocatedAmount": 50000.0,
+      "sharesToBuy": 1,
+      "entryPrice": 28322.66,
+      "strictStopLoss": 26056.85,
+      "pivotTargetExit": 34836.87
+    },
+    "fibonacciLevels": {
+      "23.6%": 50172.84,
+      "38.2%": 44372.61,
+      "50.0%": 39684.76,
+      "61.8%": 34996.9,
+      "78.6%": 28322.66,
+      "100.0%": 19820.96
+    },
+    "fibMatchLevel": "78.6%",
+    "fibMatchPrice": 28322.66,
+    "fibMatchDistancePct": 1.92,
     "trendlineSlope": null,
     "anchor1Date": null,
     "anchor2Date": null
   },
   {
     "ticker": "ICICIAMC",
-    "currentPrice": 2960.0,
+    "currentPrice": 2960.1,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 3019.02,
@@ -3634,11 +3634,11 @@
     },
     "fibonacciLevels": {
       "23.6%": 42668.39,
-      "38.2%": 37383.07,
+      "38.2%": 37383.06,
       "50.0%": 33111.36,
       "61.8%": 28839.66,
       "78.6%": 22757.91,
-      "100.0%": 15010.92
+      "100.0%": 15010.93
     },
     "fibMatchLevel": "61.8%",
     "fibMatchPrice": 28839.66,
@@ -3734,7 +3734,7 @@
     "notificationTrigger": false,
     "confluenceScore": 9,
     "patternZone": "Fib 61.8% support",
-    "wickTouches": 12,
+    "wickTouches": null,
     "timeframe": "monthly",
     "signalType": "FIBONACCI",
     "week52High": null,
@@ -3757,9 +3757,9 @@
     "fibMatchLevel": "61.8%",
     "fibMatchPrice": 2065.82,
     "fibMatchDistancePct": 2.86,
-    "trendlineSlope": 0.335074,
-    "anchor1Date": "2020-09",
-    "anchor2Date": "2026-04"
+    "trendlineSlope": null,
+    "anchor1Date": null,
+    "anchor2Date": null
   },
   {
     "ticker": "DMART",
@@ -3772,7 +3772,7 @@
     "notificationTrigger": false,
     "confluenceScore": 9,
     "patternZone": "Fib 61.8% support",
-    "wickTouches": 11,
+    "wickTouches": null,
     "timeframe": "monthly",
     "signalType": "FIBONACCI",
     "week52High": null,
@@ -3795,9 +3795,9 @@
     "fibMatchLevel": "61.8%",
     "fibMatchPrice": 3322.51,
     "fibMatchDistancePct": 3.24,
-    "trendlineSlope": 26.134906,
-    "anchor1Date": "2020-10",
-    "anchor2Date": "2025-03"
+    "trendlineSlope": null,
+    "anchor1Date": null,
+    "anchor2Date": null
   },
   {
     "ticker": "BDL",
@@ -3810,7 +3810,7 @@
     "notificationTrigger": false,
     "confluenceScore": 9,
     "patternZone": "Fib 50.0% support",
-    "wickTouches": 6,
+    "wickTouches": null,
     "timeframe": "monthly",
     "signalType": "FIBONACCI",
     "week52High": null,
@@ -3833,9 +3833,9 @@
     "fibMatchLevel": "50.0%",
     "fibMatchPrice": 1077.65,
     "fibMatchDistancePct": 3.91,
-    "trendlineSlope": 21.931034,
-    "anchor1Date": "2023-10",
-    "anchor2Date": "2026-03"
+    "trendlineSlope": null,
+    "anchor1Date": null,
+    "anchor2Date": null
   },
   {
     "ticker": "GODREJCP",
@@ -3848,7 +3848,7 @@
     "notificationTrigger": false,
     "confluenceScore": 9,
     "patternZone": "Fib 61.8% support",
-    "wickTouches": 7,
+    "wickTouches": null,
     "timeframe": "monthly",
     "signalType": "FIBONACCI",
     "week52High": null,
@@ -3871,9 +3871,9 @@
     "fibMatchLevel": "61.8%",
     "fibMatchPrice": 813.19,
     "fibMatchDistancePct": 4.16,
-    "trendlineSlope": 6.265306,
-    "anchor1Date": "2022-03",
-    "anchor2Date": "2026-04"
+    "trendlineSlope": null,
+    "anchor1Date": null,
+    "anchor2Date": null
   },
   {
     "ticker": "AMBUJACEM",
@@ -3924,7 +3924,7 @@
     "notificationTrigger": false,
     "confluenceScore": 9,
     "patternZone": "Fib 61.8% support",
-    "wickTouches": 13,
+    "wickTouches": null,
     "timeframe": "monthly",
     "signalType": "FIBONACCI",
     "week52High": null,
@@ -3947,9 +3947,9 @@
     "fibMatchLevel": "61.8%",
     "fibMatchPrice": 1186.3,
     "fibMatchDistancePct": 4.58,
-    "trendlineSlope": 13.777908,
-    "anchor1Date": "2020-05",
-    "anchor2Date": "2025-03"
+    "trendlineSlope": null,
+    "anchor1Date": null,
+    "anchor2Date": null
   },
   {
     "ticker": "HYUNDAI",
@@ -3962,7 +3962,7 @@
     "notificationTrigger": false,
     "confluenceScore": 9,
     "patternZone": "Fib 78.6% support",
-    "wickTouches": 3,
+    "wickTouches": null,
     "timeframe": "monthly",
     "signalType": "FIBONACCI",
     "week52High": null,
@@ -3985,9 +3985,9 @@
     "fibMatchLevel": "78.6%",
     "fibMatchPrice": 1914.61,
     "fibMatchDistancePct": 4.63,
-    "trendlineSlope": 9.691671,
-    "anchor1Date": "2025-04",
-    "anchor2Date": "2026-04"
+    "trendlineSlope": null,
+    "anchor1Date": null,
+    "anchor2Date": null
   },
   {
     "ticker": "WIPRO",
@@ -4029,16 +4029,16 @@
   },
   {
     "ticker": "THERMAX",
-    "currentPrice": 2677.7,
+    "currentPrice": 2682.8,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 2556.84,
-    "distanceRemaining": 4.73,
+    "distanceRemaining": 4.93,
     "signalStatus": "WATCHLIST",
     "notificationTrigger": false,
     "confluenceScore": 9,
     "patternZone": "Fib 61.8% support",
-    "wickTouches": 7,
+    "wickTouches": null,
     "timeframe": "monthly",
     "signalType": "FIBONACCI",
     "week52High": null,
@@ -4060,10 +4060,10 @@
     },
     "fibMatchLevel": "61.8%",
     "fibMatchPrice": 2556.84,
-    "fibMatchDistancePct": 4.73,
-    "trendlineSlope": 32.883064,
-    "anchor1Date": "2020-10",
-    "anchor2Date": "2025-12"
+    "fibMatchDistancePct": 4.93,
+    "trendlineSlope": null,
+    "anchor1Date": null,
+    "anchor2Date": null
   },
   {
     "ticker": "HAVELLS",
@@ -4108,7 +4108,7 @@
     "currentPrice": 2470.0,
     "ema50": null,
     "ema200": null,
-    "triggerPrice": 2468.44,
+    "triggerPrice": 2468.45,
     "distanceRemaining": 0.66,
     "signalStatus": "CRITICAL_TOUCH",
     "notificationTrigger": true,
@@ -4122,9 +4122,9 @@
     "positionSizing": {
       "allocatedAmount": 50000.0,
       "sharesToBuy": 20,
-      "entryPrice": 2468.44,
-      "strictStopLoss": 2270.96,
-      "pivotTargetExit": 3036.18
+      "entryPrice": 2468.45,
+      "strictStopLoss": 2270.97,
+      "pivotTargetExit": 3036.19
     },
     "fibonacciLevels": {
       "23.6%": 2963.17,
@@ -4175,7 +4175,7 @@
     "fibMatchLevel": "61.8%",
     "fibMatchPrice": 22047.56,
     "fibMatchDistancePct": 0.24,
-    "trendlineSlope": 49.128,
+    "trendlineSlope": 49.1281,
     "anchor1Date": "2020-09",
     "anchor2Date": "2026-10"
   },
@@ -4219,7 +4219,7 @@
   },
   {
     "ticker": "3MINDIA",
-    "currentPrice": 27265.0,
+    "currentPrice": 27880.0,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 27377.01,
@@ -4250,14 +4250,14 @@
     },
     "fibMatchLevel": "50.0%",
     "fibMatchPrice": 26985.13,
-    "fibMatchDistancePct": 1.04,
+    "fibMatchDistancePct": 3.32,
     "trendlineSlope": 152.4423,
     "anchor1Date": "2020-05",
     "anchor2Date": "2023-01"
   },
   {
     "ticker": "CRISIL",
-    "currentPrice": 3858.7,
+    "currentPrice": 3862.0,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 3937.88,
@@ -4288,14 +4288,14 @@
     },
     "fibMatchLevel": "50.0%",
     "fibMatchPrice": 3856.69,
-    "fibMatchDistancePct": 0.05,
+    "fibMatchDistancePct": 0.14,
     "trendlineSlope": 34.2176,
     "anchor1Date": "2021-04",
     "anchor2Date": "2026-04"
   },
   {
     "ticker": "M&MFIN",
-    "currentPrice": 255.3,
+    "currentPrice": 255.65,
     "ema50": null,
     "ema200": null,
     "triggerPrice": 236.91,
@@ -4326,7 +4326,7 @@
     },
     "fibMatchLevel": "50.0%",
     "fibMatchPrice": 245.34,
-    "fibMatchDistancePct": 4.06,
+    "fibMatchDistancePct": 4.2,
     "trendlineSlope": 2.1296,
     "anchor1Date": "2020-05",
     "anchor2Date": "2022-03"
