@@ -684,44 +684,6 @@
     "anchor2Date": "2026-11"
   },
   {
-    "ticker": "SKIPPER",
-    "currentPrice": 484.15,
-    "ema50": null,
-    "ema200": null,
-    "triggerPrice": 480.57,
-    "distanceRemaining": 1.75,
-    "signalStatus": "WATCHLIST",
-    "notificationTrigger": false,
-    "confluenceScore": 10,
-    "patternZone": "Trendline touch only",
-    "wickTouches": 7,
-    "timeframe": "monthly",
-    "signalType": "TRENDLINE",
-    "week52High": 616.8,
-    "week52Low": 327.0,
-    "positionSizing": {
-      "allocatedAmount": 50000.0,
-      "sharesToBuy": 104,
-      "entryPrice": 480.57,
-      "strictStopLoss": 442.12,
-      "pivotTargetExit": 591.1
-    },
-    "fibonacciLevels": {
-      "23.6%": 511.8,
-      "38.2%": 417.17,
-      "50.0%": 340.69,
-      "61.8%": 264.21,
-      "78.6%": 155.31,
-      "100.0%": 16.61
-    },
-    "fibMatchLevel": null,
-    "fibMatchPrice": null,
-    "fibMatchDistancePct": null,
-    "trendlineSlope": 8.7872,
-    "anchor1Date": "2023-03",
-    "anchor2Date": "2026-10"
-  },
-  {
     "ticker": "MIDHANI",
     "currentPrice": 375.9,
     "ema50": null,
@@ -756,6 +718,44 @@
     "fibMatchPrice": null,
     "fibMatchDistancePct": null,
     "trendlineSlope": 4.3468,
+    "anchor1Date": "2023-03",
+    "anchor2Date": "2026-10"
+  },
+  {
+    "ticker": "SKIPPER",
+    "currentPrice": 484.15,
+    "ema50": null,
+    "ema200": null,
+    "triggerPrice": 480.57,
+    "distanceRemaining": 2.2,
+    "signalStatus": "WATCHLIST",
+    "notificationTrigger": false,
+    "confluenceScore": 10,
+    "patternZone": "Trendline touch only",
+    "wickTouches": 7,
+    "timeframe": "monthly",
+    "signalType": "TRENDLINE",
+    "week52High": 616.8,
+    "week52Low": 327.0,
+    "positionSizing": {
+      "allocatedAmount": 50000.0,
+      "sharesToBuy": 104,
+      "entryPrice": 480.57,
+      "strictStopLoss": 442.12,
+      "pivotTargetExit": 591.1
+    },
+    "fibonacciLevels": {
+      "23.6%": 511.8,
+      "38.2%": 417.17,
+      "50.0%": 340.69,
+      "61.8%": 264.21,
+      "78.6%": 155.31,
+      "100.0%": 16.61
+    },
+    "fibMatchLevel": null,
+    "fibMatchPrice": null,
+    "fibMatchDistancePct": null,
+    "trendlineSlope": 8.7872,
     "anchor1Date": "2023-03",
     "anchor2Date": "2026-10"
   },
@@ -1401,7 +1401,7 @@
     "fibMatchLevel": null,
     "fibMatchPrice": null,
     "fibMatchDistancePct": null,
-    "trendlineSlope": 4.8379,
+    "trendlineSlope": 4.838,
     "anchor1Date": "2021-04",
     "anchor2Date": "2026-11"
   },

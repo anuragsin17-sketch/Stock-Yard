@@ -912,6 +912,44 @@
     "anchor2Date": "2026-10"
   },
   {
+    "ticker": "BHARTIARTL",
+    "currentPrice": 1957.0,
+    "ema50": null,
+    "ema200": null,
+    "triggerPrice": 1904.09,
+    "distanceRemaining": 1.31,
+    "signalStatus": "WATCHLIST",
+    "notificationTrigger": false,
+    "confluenceScore": 10,
+    "patternZone": "Trendline touch only",
+    "wickTouches": 19,
+    "timeframe": "monthly",
+    "signalType": "TRENDLINE",
+    "week52High": 2172.9,
+    "week52Low": 1718.87,
+    "positionSizing": {
+      "allocatedAmount": 50000.0,
+      "sharesToBuy": 26,
+      "entryPrice": 1904.09,
+      "strictStopLoss": 1751.76,
+      "pivotTargetExit": 2342.03
+    },
+    "fibonacciLevels": {
+      "23.6%": 1751.98,
+      "38.2%": 1491.57,
+      "50.0%": 1281.11,
+      "61.8%": 1070.65,
+      "78.6%": 771.01,
+      "100.0%": 389.32
+    },
+    "fibMatchLevel": null,
+    "fibMatchPrice": null,
+    "fibMatchDistancePct": null,
+    "trendlineSlope": 26.4607,
+    "anchor1Date": "2023-03",
+    "anchor2Date": "2026-05"
+  },
+  {
     "ticker": "ONGC",
     "currentPrice": 219.55,
     "ema50": null,
@@ -1024,44 +1062,6 @@
     "trendlineSlope": 1.5278,
     "anchor1Date": "2022-03",
     "anchor2Date": "2023-03"
-  },
-  {
-    "ticker": "BHARTIARTL",
-    "currentPrice": 1957.0,
-    "ema50": null,
-    "ema200": null,
-    "triggerPrice": 1904.09,
-    "distanceRemaining": 1.39,
-    "signalStatus": "WATCHLIST",
-    "notificationTrigger": false,
-    "confluenceScore": 10,
-    "patternZone": "Trendline touch only",
-    "wickTouches": 19,
-    "timeframe": "monthly",
-    "signalType": "TRENDLINE",
-    "week52High": 2172.9,
-    "week52Low": 1718.87,
-    "positionSizing": {
-      "allocatedAmount": 50000.0,
-      "sharesToBuy": 26,
-      "entryPrice": 1904.09,
-      "strictStopLoss": 1751.76,
-      "pivotTargetExit": 2342.03
-    },
-    "fibonacciLevels": {
-      "23.6%": 1751.98,
-      "38.2%": 1491.57,
-      "50.0%": 1281.11,
-      "61.8%": 1070.65,
-      "78.6%": 771.01,
-      "100.0%": 389.32
-    },
-    "fibMatchLevel": null,
-    "fibMatchPrice": null,
-    "fibMatchDistancePct": null,
-    "trendlineSlope": 26.4607,
-    "anchor1Date": "2023-03",
-    "anchor2Date": "2026-05"
   },
   {
     "ticker": "DRREDDY",
@@ -1430,11 +1430,11 @@
     },
     "fibonacciLevels": {
       "23.6%": 137474.85,
-      "38.2%": 121495.39,
-      "50.0%": 108580.49,
-      "61.8%": 95665.59,
-      "78.6%": 77278.27,
-      "100.0%": 53856.33
+      "38.2%": 121495.4,
+      "50.0%": 108580.5,
+      "61.8%": 95665.6,
+      "78.6%": 77278.28,
+      "100.0%": 53856.34
     },
     "fibMatchLevel": null,
     "fibMatchPrice": null,
@@ -2964,6 +2964,44 @@
     "anchor2Date": "2024-06"
   },
   {
+    "ticker": "ICICIPRULI",
+    "currentPrice": 444.2,
+    "ema50": null,
+    "ema200": null,
+    "triggerPrice": 442.4,
+    "distanceRemaining": 0.41,
+    "signalStatus": "WATCHLIST",
+    "notificationTrigger": false,
+    "confluenceScore": 9,
+    "patternZone": "Fib 100.0% support",
+    "wickTouches": null,
+    "timeframe": "monthly",
+    "signalType": "FIBONACCI",
+    "week52High": null,
+    "week52Low": null,
+    "positionSizing": {
+      "allocatedAmount": 50000.0,
+      "sharesToBuy": 113,
+      "entryPrice": 442.4,
+      "strictStopLoss": 407.01,
+      "pivotTargetExit": 544.15
+    },
+    "fibonacciLevels": {
+      "23.6%": 510.82,
+      "38.2%": 497.74,
+      "50.0%": 487.18,
+      "61.8%": 476.61,
+      "78.6%": 461.56,
+      "100.0%": 442.4
+    },
+    "fibMatchLevel": "100.0%",
+    "fibMatchPrice": 442.4,
+    "fibMatchDistancePct": 0.41,
+    "trendlineSlope": null,
+    "anchor1Date": null,
+    "anchor2Date": null
+  },
+  {
     "ticker": "TATACAP",
     "currentPrice": 342.0,
     "ema50": null,
@@ -3306,44 +3344,6 @@
     "anchor2Date": null
   },
   {
-    "ticker": "ICICIPRULI",
-    "currentPrice": 450.0,
-    "ema50": null,
-    "ema200": null,
-    "triggerPrice": 442.4,
-    "distanceRemaining": 1.72,
-    "signalStatus": "WATCHLIST",
-    "notificationTrigger": false,
-    "confluenceScore": 9,
-    "patternZone": "Fib 100.0% support",
-    "wickTouches": null,
-    "timeframe": "monthly",
-    "signalType": "FIBONACCI",
-    "week52High": null,
-    "week52Low": null,
-    "positionSizing": {
-      "allocatedAmount": 50000.0,
-      "sharesToBuy": 113,
-      "entryPrice": 442.4,
-      "strictStopLoss": 407.01,
-      "pivotTargetExit": 544.15
-    },
-    "fibonacciLevels": {
-      "23.6%": 510.82,
-      "38.2%": 497.74,
-      "50.0%": 487.18,
-      "61.8%": 476.61,
-      "78.6%": 461.56,
-      "100.0%": 442.4
-    },
-    "fibMatchLevel": "100.0%",
-    "fibMatchPrice": 442.4,
-    "fibMatchDistancePct": 1.72,
-    "trendlineSlope": null,
-    "anchor1Date": null,
-    "anchor2Date": null
-  },
-  {
     "ticker": "TIINDIA",
     "currentPrice": 1961.0,
     "ema50": null,
@@ -3368,7 +3368,7 @@
     },
     "fibonacciLevels": {
       "23.6%": 3729.08,
-      "38.2%": 3067.55,
+      "38.2%": 3067.54,
       "50.0%": 2532.88,
       "61.8%": 1998.21,
       "78.6%": 1236.99,
@@ -3500,7 +3500,7 @@
     "currentPrice": 29510.0,
     "ema50": null,
     "ema200": null,
-    "triggerPrice": 28839.65,
+    "triggerPrice": 28839.66,
     "distanceRemaining": 2.32,
     "signalStatus": "WATCHLIST",
     "notificationTrigger": false,
@@ -3514,20 +3514,20 @@
     "positionSizing": {
       "allocatedAmount": 50000.0,
       "sharesToBuy": 1,
-      "entryPrice": 28839.65,
-      "strictStopLoss": 26532.48,
-      "pivotTargetExit": 35472.77
+      "entryPrice": 28839.66,
+      "strictStopLoss": 26532.49,
+      "pivotTargetExit": 35472.78
     },
     "fibonacciLevels": {
-      "23.6%": 42668.39,
-      "38.2%": 37383.06,
+      "23.6%": 42668.4,
+      "38.2%": 37383.07,
       "50.0%": 33111.36,
-      "61.8%": 28839.65,
+      "61.8%": 28839.66,
       "78.6%": 22757.91,
       "100.0%": 15010.92
     },
     "fibMatchLevel": "61.8%",
-    "fibMatchPrice": 28839.65,
+    "fibMatchPrice": 28839.66,
     "fibMatchDistancePct": 2.32,
     "trendlineSlope": null,
     "anchor1Date": null,
@@ -3825,7 +3825,7 @@
     "fibonacciLevels": {
       "23.6%": 1225.0,
       "38.2%": 1067.6,
-      "50.0%": 940.4,
+      "50.0%": 940.39,
       "61.8%": 813.19,
       "78.6%": 632.08,
       "100.0%": 401.38
@@ -3863,7 +3863,7 @@
     "fibonacciLevels": {
       "23.6%": 50172.84,
       "38.2%": 44372.61,
-      "50.0%": 39684.75,
+      "50.0%": 39684.76,
       "61.8%": 34996.9,
       "78.6%": 28322.66,
       "100.0%": 19820.96
@@ -4099,7 +4099,7 @@
     "fibMatchLevel": "61.8%",
     "fibMatchPrice": 22047.56,
     "fibMatchDistancePct": 0.22,
-    "trendlineSlope": 49.128,
+    "trendlineSlope": 49.1281,
     "anchor1Date": "2020-09",
     "anchor2Date": "2026-10"
   },
