@@ -38,6 +38,44 @@
     "anchor2Date": "2026-05"
   },
   {
+    "ticker": "GOKULAGRO",
+    "currentPrice": 175.34,
+    "ema50": null,
+    "ema200": null,
+    "triggerPrice": 172.01,
+    "distanceRemaining": 0.17,
+    "signalStatus": "CRITICAL_TOUCH",
+    "notificationTrigger": true,
+    "confluenceScore": 10,
+    "patternZone": "Trendline touch only",
+    "wickTouches": 3,
+    "timeframe": "monthly",
+    "signalType": "TRENDLINE",
+    "week52High": 259.8,
+    "week52Low": 151.0,
+    "positionSizing": {
+      "allocatedAmount": 50000.0,
+      "sharesToBuy": 290,
+      "entryPrice": 172.01,
+      "strictStopLoss": 158.25,
+      "pivotTargetExit": 211.57
+    },
+    "fibonacciLevels": {
+      "23.6%": 199.44,
+      "38.2%": 162.09,
+      "50.0%": 131.91,
+      "61.8%": 101.73,
+      "78.6%": 58.76,
+      "100.0%": 4.03
+    },
+    "fibMatchLevel": null,
+    "fibMatchPrice": null,
+    "fibMatchDistancePct": null,
+    "trendlineSlope": 3.7731,
+    "anchor1Date": "2024-03",
+    "anchor2Date": "2025-04"
+  },
+  {
     "ticker": "JKPAPER",
     "currentPrice": 356.7,
     "ema50": null,
@@ -112,44 +150,6 @@
     "trendlineSlope": 27.0787,
     "anchor1Date": "2023-01",
     "anchor2Date": "2026-10"
-  },
-  {
-    "ticker": "GOKULAGRO",
-    "currentPrice": 175.34,
-    "ema50": null,
-    "ema200": null,
-    "triggerPrice": 172.01,
-    "distanceRemaining": 0.44,
-    "signalStatus": "CRITICAL_TOUCH",
-    "notificationTrigger": true,
-    "confluenceScore": 10,
-    "patternZone": "Trendline touch only",
-    "wickTouches": 3,
-    "timeframe": "monthly",
-    "signalType": "TRENDLINE",
-    "week52High": 259.8,
-    "week52Low": 151.0,
-    "positionSizing": {
-      "allocatedAmount": 50000.0,
-      "sharesToBuy": 290,
-      "entryPrice": 172.01,
-      "strictStopLoss": 158.25,
-      "pivotTargetExit": 211.57
-    },
-    "fibonacciLevels": {
-      "23.6%": 199.44,
-      "38.2%": 162.09,
-      "50.0%": 131.91,
-      "61.8%": 101.73,
-      "78.6%": 58.76,
-      "100.0%": 4.03
-    },
-    "fibMatchLevel": null,
-    "fibMatchPrice": null,
-    "fibMatchDistancePct": null,
-    "trendlineSlope": 3.7731,
-    "anchor1Date": "2024-03",
-    "anchor2Date": "2025-04"
   },
   {
     "ticker": "HCG",
@@ -1482,6 +1482,44 @@
     "anchor2Date": "2026-11"
   },
   {
+    "ticker": "MANORAMA",
+    "currentPrice": 1594.9,
+    "ema50": null,
+    "ema200": null,
+    "triggerPrice": 1507.69,
+    "distanceRemaining": 4.03,
+    "signalStatus": "MONITORING",
+    "notificationTrigger": false,
+    "confluenceScore": 10,
+    "patternZone": "Trendline touch only",
+    "wickTouches": 6,
+    "timeframe": "monthly",
+    "signalType": "TRENDLINE",
+    "week52High": 2161.0,
+    "week52Low": 1060.19,
+    "positionSizing": {
+      "allocatedAmount": 50000.0,
+      "sharesToBuy": 33,
+      "entryPrice": 1507.69,
+      "strictStopLoss": 1387.07,
+      "pivotTargetExit": 1854.46
+    },
+    "fibonacciLevels": {
+      "23.6%": 1689.65,
+      "38.2%": 1398.05,
+      "50.0%": 1162.38,
+      "61.8%": 926.7,
+      "78.6%": 591.16,
+      "100.0%": 163.75
+    },
+    "fibMatchLevel": null,
+    "fibMatchPrice": null,
+    "fibMatchDistancePct": null,
+    "trendlineSlope": 36.5613,
+    "anchor1Date": "2024-03",
+    "anchor2Date": "2025-03"
+  },
+  {
     "ticker": "ADVENZYMES",
     "currentPrice": 292.85,
     "ema50": null,
@@ -1518,44 +1556,6 @@
     "trendlineSlope": 1.039,
     "anchor1Date": "2023-03",
     "anchor2Date": "2026-03"
-  },
-  {
-    "ticker": "MANORAMA",
-    "currentPrice": 1594.9,
-    "ema50": null,
-    "ema200": null,
-    "triggerPrice": 1507.69,
-    "distanceRemaining": 4.47,
-    "signalStatus": "MONITORING",
-    "notificationTrigger": false,
-    "confluenceScore": 10,
-    "patternZone": "Trendline touch only",
-    "wickTouches": 6,
-    "timeframe": "monthly",
-    "signalType": "TRENDLINE",
-    "week52High": 2161.0,
-    "week52Low": 1060.19,
-    "positionSizing": {
-      "allocatedAmount": 50000.0,
-      "sharesToBuy": 33,
-      "entryPrice": 1507.69,
-      "strictStopLoss": 1387.07,
-      "pivotTargetExit": 1854.46
-    },
-    "fibonacciLevels": {
-      "23.6%": 1689.65,
-      "38.2%": 1398.05,
-      "50.0%": 1162.38,
-      "61.8%": 926.7,
-      "78.6%": 591.16,
-      "100.0%": 163.75
-    },
-    "fibMatchLevel": null,
-    "fibMatchPrice": null,
-    "fibMatchDistancePct": null,
-    "trendlineSlope": 36.5613,
-    "anchor1Date": "2024-03",
-    "anchor2Date": "2025-03"
   },
   {
     "ticker": "REFEX",
@@ -2227,7 +2227,7 @@
       "pivotTargetExit": 1763.98
     },
     "fibonacciLevels": {
-      "23.6%": 2711.56,
+      "23.6%": 2711.55,
       "38.2%": 2223.32,
       "50.0%": 1828.73,
       "61.8%": 1434.13,
@@ -3387,7 +3387,7 @@
     "ema50": null,
     "ema200": null,
     "triggerPrice": 638.79,
-    "distanceRemaining": 0.59,
+    "distanceRemaining": 0.75,
     "signalStatus": "CRITICAL_TOUCH",
     "notificationTrigger": true,
     "confluenceScore": 8,
