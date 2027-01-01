@@ -1,9 +1,9 @@
 {
   "last_scan_run": {
-    "timestamp": "2026-12-31 18:00 IST",
-    "date": "2026-12-31",
-    "new_stocks": 11,
-    "total": 260
+    "timestamp": "2027-01-01 18:23 IST",
+    "date": "2027-01-01",
+    "new_stocks": 6,
+    "total": 266
   },
   "stocks": [
     {
@@ -6373,6 +6373,108 @@
       "in_entry_zone": false,
       "ltp_updated_at": "2027-01-01T18:14:24.210512",
       "in_place_order_zone": false
+    },
+    {
+      "ticker": "NICCOPAR",
+      "company": "NICCOPAR",
+      "added_date": "2027-01-01",
+      "gain_pct": 19.99,
+      "close_price": 78.56,
+      "prev_close": 65.47,
+      "prev_day_low": 63.81,
+      "alert_threshold": 67.0,
+      "sl_price": 61.26,
+      "target_price": 73.38,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 98.99,
+      "week_52_low": 62.08
+    },
+    {
+      "ticker": "HIRECT",
+      "company": "HIRECT",
+      "added_date": "2027-01-01",
+      "gain_pct": 19.36,
+      "close_price": 656.65,
+      "prev_close": 550.15,
+      "prev_day_low": 539.2,
+      "alert_threshold": 566.16,
+      "sl_price": 517.63,
+      "target_price": 620.08,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 1399.0,
+      "week_52_low": 544.75
+    },
+    {
+      "ticker": "KALAMANDIR",
+      "company": "KALAMANDIR",
+      "added_date": "2027-01-01",
+      "gain_pct": 15.27,
+      "close_price": 100.03,
+      "prev_close": 86.78,
+      "prev_day_low": 81.95,
+      "alert_threshold": 86.05,
+      "sl_price": 78.67,
+      "target_price": 94.24,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 157.4,
+      "week_52_low": 64.3
+    },
+    {
+      "ticker": "JPOLYINVST",
+      "company": "JPOLYINVST",
+      "added_date": "2027-01-01",
+      "gain_pct": 14.37,
+      "close_price": 1202.1,
+      "prev_close": 1051.1,
+      "prev_day_low": 1029.1,
+      "alert_threshold": 1080.56,
+      "sl_price": 987.94,
+      "target_price": 1183.46,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 1487.7,
+      "week_52_low": 842.7
+    },
+    {
+      "ticker": "BYKE",
+      "company": "BYKE",
+      "added_date": "2027-01-01",
+      "gain_pct": 13.87,
+      "close_price": 27.66,
+      "prev_close": 24.29,
+      "prev_day_low": 22.61,
+      "alert_threshold": 23.74,
+      "sl_price": 21.71,
+      "target_price": 26.0,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 61.65,
+      "week_52_low": 22.5
+    },
+    {
+      "ticker": "ASTEC",
+      "company": "ASTEC",
+      "added_date": "2027-01-01",
+      "gain_pct": 12.57,
+      "close_price": 489.0,
+      "prev_close": 434.4,
+      "prev_day_low": 413.81,
+      "alert_threshold": 434.5,
+      "sl_price": 397.26,
+      "target_price": 475.88,
+      "vol_ratio": 0.0,
+      "alerted": false,
+      "alert_sent_at": null,
+      "week_52_high": 850.0,
+      "week_52_low": 422.25
     }
   ]
 }
